@@ -1,0 +1,2554 @@
+{
+  "descrizione": "Formati di grounding del vocabolario controllato per esperimenti Zero-Shot e Few-Shot",
+  "totale_etichette": 163,
+  "json_schema_output": {
+    "type": "object",
+    "properties": {
+      "target_labels": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "enum": [
+            "turismo",
+            "industria alimentare",
+            "sport",
+            "agricoltura",
+            "tempo libero",
+            "artigianato",
+            "industria chimica",
+            "industria meccanica",
+            "trasporto terrestre",
+            "montagna",
+            "esposizioni",
+            "editoria",
+            "industria tessile",
+            "musica",
+            "teatro",
+            "feste",
+            "trasporto marittimo",
+            "amministrazione centrale",
+            "mare",
+            "compagnia di navigazione",
+            "abbigliamento",
+            "mostra d'arte",
+            "allevamento",
+            "pittura",
+            "amministrazione comunale",
+            "celebrazioni",
+            "trasporto aereo",
+            "politica",
+            "quotidiano",
+            "industria della gomma",
+            "banche",
+            "istruzione",
+            "industria farmaceutica",
+            "lago",
+            "libro",
+            "automobile",
+            "città",
+            "industria petrolifera",
+            "bicicletta",
+            "partiti politici",
+            "scultura",
+            "concerto",
+            "amministrazione regionale",
+            "forze armate",
+            "difesa nazionale",
+            "industria del tabacco",
+            "birra",
+            "industria elettrica",
+            "vino",
+            "industria della carta",
+            "industria elettronica",
+            "guerra",
+            "alberghi",
+            "amministrazione provinciale",
+            "dolciumi",
+            "acqua minerale",
+            "musei",
+            "linea ferroviaria",
+            "sapone",
+            "lotteria",
+            "tessuti",
+            "hotel",
+            "industria calzaturiera",
+            "derivati del petrolio",
+            "pasticceria",
+            "cosmetici",
+            "treno",
+            "formaggio",
+            "architettura",
+            "letteratura",
+            "esercito",
+            "fotografia",
+            "vino spumante",
+            "sindacato",
+            "periodico",
+            "uva",
+            "caramelle",
+            "illuminazione",
+            "piroscafo",
+            "industria metallurgica",
+            "pesca",
+            "caffè",
+            "grafica",
+            "motocicletta",
+            "impermeabile",
+            "università",
+            "aeroplano",
+            "arte",
+            "insetticida",
+            "cavallo",
+            "marsala",
+            "riscaldamento",
+            "circo",
+            "governo",
+            "biscotti",
+            "previdenza sociale",
+            "scarpe",
+            "calcio",
+            "cognac",
+            "cacao",
+            "lana",
+            "pollame",
+            "pneumatico",
+            "pelletteria",
+            "concime",
+            "danza",
+            "biancheria intima",
+            "prima guerra mondiale",
+            "benzina",
+            "olimpiadi",
+            "cioccolatini",
+            "lampadina",
+            "seconda guerra mondiale",
+            "aperitivo",
+            "costume",
+            "aviazione",
+            "ristorante",
+            "salumi",
+            "gioco",
+            "propaganda politica",
+            "re",
+            "sigaretta",
+            "maschere",
+            "margarina",
+            "balletto",
+            "industria ottica",
+            "grano",
+            "ministero",
+            "laghi",
+            "latte",
+            "estratto di carne",
+            "ortaggi",
+            "motore",
+            "fiume",
+            "disegno",
+            "cultura",
+            "trattore",
+            "arti decorative",
+            "televisore",
+            "pittore",
+            "vernice",
+            "maglieria",
+            "burro",
+            "televisione",
+            "aranciata",
+            "design",
+            "incisione",
+            "operetta",
+            "frigorifero",
+            "tè",
+            "tram",
+            "casinò",
+            "cuoio",
+            "crociera",
+            "gelato",
+            "trasmissione radiofonica",
+            "cappotto",
+            "pantaloni",
+            "pianoforte",
+            "autobus",
+            "ceramica",
+            "giacca",
+            "macchina fotografica"
+          ]
+        },
+        "minItems": 1,
+        "description": "Una o più categorie merceologiche selezionate esclusivamente dal vocabolario controllato."
+      }
+    },
+    "required": [
+      "target_labels"
+    ]
+  },
+  "formato_1_flat": {
+    "etichette_ordinate_per_frequenza": [
+      "turismo",
+      "industria alimentare",
+      "sport",
+      "agricoltura",
+      "tempo libero",
+      "artigianato",
+      "industria chimica",
+      "industria meccanica",
+      "trasporto terrestre",
+      "montagna",
+      "esposizioni",
+      "editoria",
+      "industria tessile",
+      "musica",
+      "teatro",
+      "feste",
+      "trasporto marittimo",
+      "amministrazione centrale",
+      "mare",
+      "compagnia di navigazione",
+      "abbigliamento",
+      "mostra d'arte",
+      "allevamento",
+      "pittura",
+      "amministrazione comunale",
+      "celebrazioni",
+      "trasporto aereo",
+      "politica",
+      "quotidiano",
+      "industria della gomma",
+      "banche",
+      "istruzione",
+      "industria farmaceutica",
+      "lago",
+      "libro",
+      "automobile",
+      "città",
+      "industria petrolifera",
+      "bicicletta",
+      "partiti politici",
+      "scultura",
+      "concerto",
+      "amministrazione regionale",
+      "forze armate",
+      "difesa nazionale",
+      "industria del tabacco",
+      "birra",
+      "industria elettrica",
+      "vino",
+      "industria della carta",
+      "industria elettronica",
+      "guerra",
+      "alberghi",
+      "amministrazione provinciale",
+      "dolciumi",
+      "acqua minerale",
+      "musei",
+      "linea ferroviaria",
+      "sapone",
+      "lotteria",
+      "tessuti",
+      "hotel",
+      "industria calzaturiera",
+      "derivati del petrolio",
+      "pasticceria",
+      "cosmetici",
+      "treno",
+      "formaggio",
+      "architettura",
+      "letteratura",
+      "esercito",
+      "fotografia",
+      "vino spumante",
+      "sindacato",
+      "periodico",
+      "uva",
+      "caramelle",
+      "illuminazione",
+      "piroscafo",
+      "industria metallurgica",
+      "pesca",
+      "caffè",
+      "grafica",
+      "motocicletta",
+      "impermeabile",
+      "università",
+      "aeroplano",
+      "arte",
+      "insetticida",
+      "cavallo",
+      "marsala",
+      "riscaldamento",
+      "circo",
+      "governo",
+      "biscotti",
+      "previdenza sociale",
+      "scarpe",
+      "calcio",
+      "cognac",
+      "cacao",
+      "lana",
+      "pollame",
+      "pneumatico",
+      "pelletteria",
+      "concime",
+      "danza",
+      "biancheria intima",
+      "prima guerra mondiale",
+      "benzina",
+      "olimpiadi",
+      "cioccolatini",
+      "lampadina",
+      "seconda guerra mondiale",
+      "aperitivo",
+      "costume",
+      "aviazione",
+      "ristorante",
+      "salumi",
+      "gioco",
+      "propaganda politica",
+      "re",
+      "sigaretta",
+      "maschere",
+      "margarina",
+      "balletto",
+      "industria ottica",
+      "grano",
+      "ministero",
+      "laghi",
+      "latte",
+      "estratto di carne",
+      "ortaggi",
+      "motore",
+      "fiume",
+      "disegno",
+      "cultura",
+      "trattore",
+      "arti decorative",
+      "televisore",
+      "pittore",
+      "vernice",
+      "maglieria",
+      "burro",
+      "televisione",
+      "aranciata",
+      "design",
+      "incisione",
+      "operetta",
+      "frigorifero",
+      "tè",
+      "tram",
+      "casinò",
+      "cuoio",
+      "crociera",
+      "gelato",
+      "trasmissione radiofonica",
+      "cappotto",
+      "pantaloni",
+      "pianoforte",
+      "autobus",
+      "ceramica",
+      "giacca",
+      "macchina fotografica"
+    ],
+    "prompt_block": "turismo, industria alimentare, sport, agricoltura, tempo libero, artigianato, industria chimica, industria meccanica, trasporto terrestre, montagna, esposizioni, editoria, industria tessile, musica, teatro, feste, trasporto marittimo, amministrazione centrale, mare, compagnia di navigazione, abbigliamento, mostra d'arte, allevamento, pittura, amministrazione comunale, celebrazioni, trasporto aereo, politica, quotidiano, industria della gomma, banche, istruzione, industria farmaceutica, lago, libro, automobile, città, industria petrolifera, bicicletta, partiti politici, scultura, concerto, amministrazione regionale, forze armate, difesa nazionale, industria del tabacco, birra, industria elettrica, vino, industria della carta, industria elettronica, guerra, alberghi, amministrazione provinciale, dolciumi, acqua minerale, musei, linea ferroviaria, sapone, lotteria, tessuti, hotel, industria calzaturiera, derivati del petrolio, pasticceria, cosmetici, treno, formaggio, architettura, letteratura, esercito, fotografia, vino spumante, sindacato, periodico, uva, caramelle, illuminazione, piroscafo, industria metallurgica, pesca, caffè, grafica, motocicletta, impermeabile, università, aeroplano, arte, insetticida, cavallo, marsala, riscaldamento, circo, governo, biscotti, previdenza sociale, scarpe, calcio, cognac, cacao, lana, pollame, pneumatico, pelletteria, concime, danza, biancheria intima, prima guerra mondiale, benzina, olimpiadi, cioccolatini, lampadina, seconda guerra mondiale, aperitivo, costume, aviazione, ristorante, salumi, gioco, propaganda politica, re, sigaretta, maschere, margarina, balletto, industria ottica, grano, ministero, laghi, latte, estratto di carne, ortaggi, motore, fiume, disegno, cultura, trattore, arti decorative, televisore, pittore, vernice, maglieria, burro, televisione, aranciata, design, incisione, operetta, frigorifero, tè, tram, casinò, cuoio, crociera, gelato, trasmissione radiofonica, cappotto, pantaloni, pianoforte, autobus, ceramica, giacca, macchina fotografica"
+  },
+  "formato_2_gerarchico": {
+    "macro_categorie_e_figli": {
+      "turismo": [
+        "montagna",
+        "mare",
+        "lago",
+        "città",
+        "alberghi",
+        "hotel",
+        "laghi",
+        "fiume",
+        "crociera"
+      ],
+      "industria alimentare": [
+        "cognac",
+        "marsala",
+        "birra",
+        "vino",
+        "acqua minerale",
+        "aranciata",
+        "vino spumante",
+        "aperitivo",
+        "cioccolatini",
+        "formaggio",
+        "burro",
+        "latte",
+        "dolciumi",
+        "caramelle",
+        "pasticceria",
+        "salumi",
+        "biscotti",
+        "estratto di carne",
+        "caffè",
+        "cacao",
+        "margarina",
+        "tè",
+        "gelato"
+      ],
+      "trasporto terrestre": [
+        "linea ferroviaria",
+        "treno",
+        "tram",
+        "autobus"
+      ],
+      "trasporto marittimo": [
+        "compagnia di navigazione",
+        "piroscafo"
+      ],
+      "trasporto aereo": [
+        "aeroplano"
+      ],
+      "sport": [
+        "olimpiadi",
+        "calcio"
+      ],
+      "artigianato": [],
+      "pittura": [
+        "scultura"
+      ],
+      "celebrazioni": [
+        "pittore"
+      ],
+      "architettura": [],
+      "fotografia": [],
+      "grafica": [],
+      "disegno": [],
+      "design": [],
+      "incisione": [],
+      "agricoltura": [
+        "uva",
+        "grano",
+        "ortaggi"
+      ],
+      "tempo libero": [
+        "feste",
+        "maschere",
+        "lotteria",
+        "gioco",
+        "casinò"
+      ],
+      "editoria": [
+        "quotidiano",
+        "libro",
+        "costume",
+        "letteratura",
+        "periodico",
+        "arte",
+        "cultura"
+      ],
+      "trasmissione radiofonica": [],
+      "propaganda politica": [],
+      "televisione": [],
+      "amministrazione comunale": [],
+      "amministrazione regionale": [],
+      "amministrazione provinciale": [],
+      "amministrazione centrale": [
+        "ministero"
+      ],
+      "forze armate": [],
+      "difesa nazionale": [
+        "esercito",
+        "aviazione"
+      ],
+      "industria chimica": [
+        "sapone",
+        "concime",
+        "cosmetici",
+        "vernice",
+        "insetticida"
+      ],
+      "mostra d'arte": [
+        "ceramica"
+      ],
+      "industria meccanica": [
+        "automobile",
+        "bicicletta",
+        "motocicletta",
+        "motore",
+        "trattore"
+      ],
+      "musica": [
+        "concerto"
+      ],
+      "teatro": [
+        "danza",
+        "balletto",
+        "operetta"
+      ],
+      "circo": [],
+      "esposizioni": [
+        "arti decorative"
+      ],
+      "industria tessile": [
+        "tessuti",
+        "lana"
+      ],
+      "abbigliamento": [
+        "impermeabile",
+        "biancheria intima",
+        "maglieria",
+        "cappotto",
+        "pantaloni",
+        "giacca"
+      ],
+      "allevamento": [
+        "cavallo",
+        "pollame"
+      ],
+      "banche": [],
+      "politica": [
+        "partiti politici"
+      ],
+      "musei": [],
+      "industria della gomma": [
+        "pneumatico"
+      ],
+      "istruzione": [
+        "università"
+      ],
+      "riscaldamento": [],
+      "industria farmaceutica": [],
+      "governo": [],
+      "re": [],
+      "industria petrolifera": [
+        "derivati del petrolio",
+        "benzina"
+      ],
+      "industria del tabacco": [
+        "sigaretta"
+      ],
+      "industria elettrica": [
+        "illuminazione",
+        "lampadina",
+        "frigorifero"
+      ],
+      "industria della carta": [],
+      "industria elettronica": [
+        "televisore"
+      ],
+      "guerra": [
+        "prima guerra mondiale",
+        "seconda guerra mondiale"
+      ],
+      "industria calzaturiera": [
+        "scarpe"
+      ],
+      "sindacato": [],
+      "industria metallurgica": [],
+      "pesca": [],
+      "ristorante": [],
+      "previdenza sociale": [],
+      "pianoforte": [],
+      "pelletteria": [
+        "cuoio"
+      ],
+      "industria ottica": [
+        "macchina fotografica"
+      ]
+    },
+    "prompt_block": "- turismo: montagna, mare, lago, città, alberghi, hotel, laghi, fiume, crociera\n- industria alimentare: cognac, marsala, birra, vino, acqua minerale, aranciata, vino spumante, aperitivo, cioccolatini, formaggio, burro, latte, dolciumi, caramelle, pasticceria, salumi, biscotti, estratto di carne, caffè, cacao, margarina, tè, gelato\n- trasporto terrestre: linea ferroviaria, treno, tram, autobus\n- trasporto marittimo: compagnia di navigazione, piroscafo\n- trasporto aereo: aeroplano\n- sport: olimpiadi, calcio\n- artigianato\n- pittura: scultura\n- celebrazioni: pittore\n- architettura\n- fotografia\n- grafica\n- disegno\n- design\n- incisione\n- agricoltura: uva, grano, ortaggi\n- tempo libero: feste, maschere, lotteria, gioco, casinò\n- editoria: quotidiano, libro, costume, letteratura, periodico, arte, cultura\n- trasmissione radiofonica\n- propaganda politica\n- televisione\n- amministrazione comunale\n- amministrazione regionale\n- amministrazione provinciale\n- amministrazione centrale: ministero\n- forze armate\n- difesa nazionale: esercito, aviazione\n- industria chimica: sapone, concime, cosmetici, vernice, insetticida\n- mostra d'arte: ceramica\n- industria meccanica: automobile, bicicletta, motocicletta, motore, trattore\n- musica: concerto\n- teatro: danza, balletto, operetta\n- circo\n- esposizioni: arti decorative\n- industria tessile: tessuti, lana\n- abbigliamento: impermeabile, biancheria intima, maglieria, cappotto, pantaloni, giacca\n- allevamento: cavallo, pollame\n- banche\n- politica: partiti politici\n- musei\n- industria della gomma: pneumatico\n- istruzione: università\n- riscaldamento\n- industria farmaceutica\n- governo\n- re\n- industria petrolifera: derivati del petrolio, benzina\n- industria del tabacco: sigaretta\n- industria elettrica: illuminazione, lampadina, frigorifero\n- industria della carta\n- industria elettronica: televisore\n- guerra: prima guerra mondiale, seconda guerra mondiale\n- industria calzaturiera: scarpe\n- sindacato\n- industria metallurgica\n- pesca\n- ristorante\n- previdenza sociale\n- pianoforte\n- pelletteria: cuoio\n- industria ottica: macchina fotografica"
+  },
+  "formato_3_kg_enriched": {
+    "schede_concetti": {
+      "turismo": {
+        "etichetta": "turismo",
+        "percorso_gerarchico": "turismo",
+        "frequenza_catalogo": 4498,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4470"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: tempo libero; ambito: 2826 vita sociale"
+      },
+      "montagna": {
+        "etichetta": "montagna",
+        "percorso_gerarchico": "turismo > montagna",
+        "frequenza_catalogo": 1037,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1987"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: ambiente geofisico; ambito: 5211 ambiente naturale"
+      },
+      "mare": {
+        "etichetta": "mare",
+        "percorso_gerarchico": "turismo > mare",
+        "frequenza_catalogo": 513,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1870"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: ambiente geofisico; ambito: 5211 ambiente naturale"
+      },
+      "lago": {
+        "etichetta": "lago",
+        "percorso_gerarchico": "turismo > lago",
+        "frequenza_catalogo": 218,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/5697"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: ambiente geofisico; ambito: 5211 ambiente naturale"
+      },
+      "città": {
+        "etichetta": "città",
+        "percorso_gerarchico": "turismo > città",
+        "frequenza_catalogo": 211,
+        "fonti": [
+          "EuroVoc",
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4709",
+          "http://vocab.getty.edu/aat/300008389"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: agglomerato urbano; ambito: 2846 urbanistica e edilizia"
+      },
+      "alberghi": {
+        "etichetta": "alberghi",
+        "percorso_gerarchico": "turismo > alberghi",
+        "frequenza_catalogo": 135,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300007166"
+        ],
+        "definizione_kg": null
+      },
+      "hotel": {
+        "etichetta": "hotel",
+        "percorso_gerarchico": "turismo > hotel",
+        "frequenza_catalogo": 122,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300007166"
+        ],
+        "definizione_kg": null
+      },
+      "laghi": {
+        "etichetta": "laghi",
+        "percorso_gerarchico": "turismo > laghi",
+        "frequenza_catalogo": 28,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300008680"
+        ],
+        "definizione_kg": null
+      },
+      "fiume": {
+        "etichetta": "fiume",
+        "percorso_gerarchico": "turismo > fiume",
+        "frequenza_catalogo": 25,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/260"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: ambiente geofisico; ambito: 5211 ambiente naturale"
+      },
+      "crociera": {
+        "etichetta": "crociera",
+        "percorso_gerarchico": "turismo > crociera",
+        "frequenza_catalogo": 19,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4767"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: turismo; ambito: 2826 vita sociale"
+      },
+      "industria alimentare": {
+        "etichetta": "industria alimentare",
+        "percorso_gerarchico": "industria alimentare",
+        "frequenza_catalogo": 2712,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1360"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 6031 industria agro-alimentare"
+      },
+      "cognac": {
+        "etichetta": "cognac",
+        "percorso_gerarchico": "industria alimentare > cognac",
+        "frequenza_catalogo": 51,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/601"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: bevanda alcolica; ambito: 6021 bevande e zucchero"
+      },
+      "marsala": {
+        "etichetta": "marsala",
+        "percorso_gerarchico": "industria alimentare > marsala",
+        "frequenza_catalogo": 63,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4720"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: vino; ambito: 6021 bevande e zucchero"
+      },
+      "birra": {
+        "etichetta": "birra",
+        "percorso_gerarchico": "industria alimentare > birra",
+        "frequenza_catalogo": 157,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4883"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: bevanda alcolica; ambito: 6021 bevande e zucchero"
+      },
+      "vino": {
+        "etichetta": "vino",
+        "percorso_gerarchico": "industria alimentare > vino",
+        "frequenza_catalogo": 153,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4713"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: bevanda alcolica; ambito: 6021 bevande e zucchero"
+      },
+      "acqua minerale": {
+        "etichetta": "acqua minerale",
+        "percorso_gerarchico": "industria alimentare > acqua minerale",
+        "frequenza_catalogo": 130,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/606"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: bevanda analcolica; ambito: 6021 bevande e zucchero"
+      },
+      "aranciata": {
+        "etichetta": "aranciata",
+        "percorso_gerarchico": "industria alimentare > aranciata",
+        "frequenza_catalogo": 21,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1665"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: bevanda analcolica; ambito: 6021 bevande e zucchero"
+      },
+      "vino spumante": {
+        "etichetta": "vino spumante",
+        "percorso_gerarchico": "industria alimentare > vino spumante",
+        "frequenza_catalogo": 88,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4722"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: vino; ambito: 6021 bevande e zucchero"
+      },
+      "aperitivo": {
+        "etichetta": "aperitivo",
+        "percorso_gerarchico": "industria alimentare > aperitivo",
+        "frequenza_catalogo": 39,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2104"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: bevanda alcolica; ambito: 6021 bevande e zucchero"
+      },
+      "cioccolatini": {
+        "etichetta": "cioccolatini",
+        "percorso_gerarchico": "industria alimentare > cioccolatini",
+        "frequenza_catalogo": 41,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2749"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: prodotto alimentare complesso; ambito: 6026 prodotto alimentare"
+      },
+      "formaggio": {
+        "etichetta": "formaggio",
+        "percorso_gerarchico": "industria alimentare > formaggio",
+        "frequenza_catalogo": 98,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1102"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: prodotto lattiero-caseario; ambito: 6016 prodotto agricolo trasformato"
+      },
+      "burro": {
+        "etichetta": "burro",
+        "percorso_gerarchico": "industria alimentare > burro",
+        "frequenza_catalogo": 22,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4860"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: prodotto lattiero-caseario; ambito: 6016 prodotto agricolo trasformato"
+      },
+      "latte": {
+        "etichetta": "latte",
+        "percorso_gerarchico": "industria alimentare > latte",
+        "frequenza_catalogo": 28,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1565"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: prodotto lattiero-caseario; ambito: 6016 prodotto agricolo trasformato"
+      },
+      "dolciumi": {
+        "etichetta": "dolciumi",
+        "percorso_gerarchico": "industria alimentare > dolciumi",
+        "frequenza_catalogo": 131,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2749"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: prodotto alimentare complesso; ambito: 6026 prodotto alimentare"
+      },
+      "caramelle": {
+        "etichetta": "caramelle",
+        "percorso_gerarchico": "industria alimentare > dolciumi > caramelle",
+        "frequenza_catalogo": 76,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2749"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: prodotto alimentare complesso; ambito: 6026 prodotto alimentare"
+      },
+      "pasticceria": {
+        "etichetta": "pasticceria",
+        "percorso_gerarchico": "industria alimentare > pasticceria",
+        "frequenza_catalogo": 106,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2277"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industria alimentare; ambito: 6031 industria agro-alimentare"
+      },
+      "salumi": {
+        "etichetta": "salumi",
+        "percorso_gerarchico": "industria alimentare > salumi",
+        "frequenza_catalogo": 36,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2738"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: prodotto alimentare complesso; ambito: 6026 prodotto alimentare"
+      },
+      "biscotti": {
+        "etichetta": "biscotti",
+        "percorso_gerarchico": "industria alimentare > biscotti",
+        "frequenza_catalogo": 56,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2749"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: prodotto alimentare complesso; ambito: 6026 prodotto alimentare"
+      },
+      "estratto di carne": {
+        "etichetta": "estratto di carne",
+        "percorso_gerarchico": "industria alimentare > estratto di carne",
+        "frequenza_catalogo": 28,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2738"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: prodotto alimentare complesso; ambito: 6026 prodotto alimentare"
+      },
+      "caffè": {
+        "etichetta": "caffè",
+        "percorso_gerarchico": "industria alimentare > caffè",
+        "frequenza_catalogo": 69,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/5088"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: pianta tropicale; ambito: 6006 prodotto vegetale"
+      },
+      "cacao": {
+        "etichetta": "cacao",
+        "percorso_gerarchico": "industria alimentare > cacao",
+        "frequenza_catalogo": 49,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/5078"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: pianta tropicale; ambito: 6006 prodotto vegetale"
+      },
+      "margarina": {
+        "etichetta": "margarina",
+        "percorso_gerarchico": "industria alimentare > margarina",
+        "frequenza_catalogo": 33,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1814"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: sostanza grassa; ambito: 6016 prodotto agricolo trasformato"
+      },
+      "tè": {
+        "etichetta": "tè",
+        "percorso_gerarchico": "industria alimentare > tè",
+        "frequenza_catalogo": 20,
+        "fonti": [
+          "EuroVoc",
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4454",
+          "http://vocab.getty.edu/aat/300249828"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: pianta tropicale; ambito: 6006 prodotto vegetale"
+      },
+      "gelato": {
+        "etichetta": "gelato",
+        "percorso_gerarchico": "industria alimentare > gelato",
+        "frequenza_catalogo": 19,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/303"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: prodotto lattiero-caseario; ambito: 6016 prodotto agricolo trasformato"
+      },
+      "trasporto terrestre": {
+        "etichetta": "trasporto terrestre",
+        "percorso_gerarchico": "trasporto terrestre",
+        "frequenza_catalogo": 1065,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4539"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 4816 trasporti terrestri"
+      },
+      "linea ferroviaria": {
+        "etichetta": "linea ferroviaria",
+        "percorso_gerarchico": "trasporto terrestre > linea ferroviaria",
+        "frequenza_catalogo": 127,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/3430"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: trasporto ferroviario; ambito: 4816 trasporti terrestri"
+      },
+      "treno": {
+        "etichetta": "treno",
+        "percorso_gerarchico": "trasporto terrestre > treno",
+        "frequenza_catalogo": 99,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4657"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: trasporto ferroviario; ambito: 4816 trasporti terrestri"
+      },
+      "tram": {
+        "etichetta": "tram",
+        "percorso_gerarchico": "trasporto terrestre > tram",
+        "frequenza_catalogo": 20,
+        "fonti": [
+          "EuroVoc",
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4657",
+          "http://vocab.getty.edu/aat/300312280"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: trasporto ferroviario; ambito: 4816 trasporti terrestri"
+      },
+      "autobus": {
+        "etichetta": "autobus",
+        "percorso_gerarchico": "trasporto terrestre > autobus",
+        "frequenza_catalogo": 17,
+        "fonti": [
+          "EuroVoc",
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4197",
+          "http://vocab.getty.edu/aat/300212677"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: parco automobilistico; ambito: 4816 trasporti terrestri"
+      },
+      "trasporto marittimo": {
+        "etichetta": "trasporto marittimo",
+        "percorso_gerarchico": "trasporto marittimo",
+        "frequenza_catalogo": 519,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4522"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 4821 trasporti marittimi e fluviali"
+      },
+      "compagnia di navigazione": {
+        "etichetta": "compagnia di navigazione",
+        "percorso_gerarchico": "trasporto marittimo > compagnia di navigazione",
+        "frequenza_catalogo": 513,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4522"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 4821 trasporti marittimi e fluviali"
+      },
+      "piroscafo": {
+        "etichetta": "piroscafo",
+        "percorso_gerarchico": "trasporto marittimo > compagnia di navigazione > piroscafo",
+        "frequenza_catalogo": 74,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4827"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: trasporto marittimo; ambito: 4821 trasporti marittimi e fluviali"
+      },
+      "trasporto aereo": {
+        "etichetta": "trasporto aereo",
+        "percorso_gerarchico": "trasporto aereo",
+        "frequenza_catalogo": 307,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4505"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 4826 trasporti aerei e spaziali"
+      },
+      "aeroplano": {
+        "etichetta": "aeroplano",
+        "percorso_gerarchico": "trasporto aereo > aeroplano",
+        "frequenza_catalogo": 67,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4438"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: flotta aerea; ambito: 4826 trasporti aerei e spaziali"
+      },
+      "sport": {
+        "etichetta": "sport",
+        "percorso_gerarchico": "sport",
+        "frequenza_catalogo": 1884,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4245"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: tempo libero; ambito: 2826 vita sociale"
+      },
+      "olimpiadi": {
+        "etichetta": "olimpiadi",
+        "percorso_gerarchico": "sport > olimpiadi",
+        "frequenza_catalogo": 42,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1530"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: manifestazione sportiva; ambito: 2826 vita sociale"
+      },
+      "calcio": {
+        "etichetta": "calcio",
+        "percorso_gerarchico": "sport > calcio",
+        "frequenza_catalogo": 53,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/5304"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: metallo non ferroso; ambito: 6816 metallurgia e siderurgia"
+      },
+      "artigianato": {
+        "etichetta": "artigianato",
+        "percorso_gerarchico": "artigianato",
+        "frequenza_catalogo": 1229,
+        "fonti": [
+          "EuroVoc",
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/3619",
+          "http://vocab.getty.edu/aat/300054704"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: struttura industriale; ambito: 6806 politiche e strutture industriali"
+      },
+      "pittura": {
+        "etichetta": "pittura",
+        "percorso_gerarchico": "pittura",
+        "frequenza_catalogo": 396,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4112"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: belle arti; ambito: 2831 cultura e religione"
+      },
+      "scultura": {
+        "etichetta": "scultura",
+        "percorso_gerarchico": "pittura > scultura",
+        "frequenza_catalogo": 168,
+        "fonti": [
+          "EuroVoc",
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/5882",
+          "http://vocab.getty.edu/aat/300047090"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: belle arti; ambito: 2831 cultura e religione"
+      },
+      "celebrazioni": {
+        "etichetta": "celebrazioni",
+        "percorso_gerarchico": "celebrazioni",
+        "frequenza_catalogo": 353,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300152441"
+        ],
+        "definizione_kg": null
+      },
+      "pittore": {
+        "etichetta": "pittore",
+        "percorso_gerarchico": "celebrazioni > pittore",
+        "frequenza_catalogo": 23,
+        "fonti": [
+          "EuroVoc",
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/3598",
+          "http://vocab.getty.edu/aat/300025136"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione"
+      },
+      "architettura": {
+        "etichetta": "architettura",
+        "percorso_gerarchico": "architettura",
+        "frequenza_catalogo": 96,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2471"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: belle arti; ambito: 2831 cultura e religione"
+      },
+      "fotografia": {
+        "etichetta": "fotografia",
+        "percorso_gerarchico": "fotografia",
+        "frequenza_catalogo": 90,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4096",
+          "http://eurovoc.europa.eu/c_cdec6719"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione | [EuroVoc] concetto padre: documento; ambito: 3221 documentazione"
+      },
+      "grafica": {
+        "etichetta": "grafica",
+        "percorso_gerarchico": "grafica",
+        "frequenza_catalogo": 69,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4837"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione"
+      },
+      "disegno": {
+        "etichetta": "disegno",
+        "percorso_gerarchico": "disegno",
+        "frequenza_catalogo": 25,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4837"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione"
+      },
+      "design": {
+        "etichetta": "design",
+        "percorso_gerarchico": "design",
+        "frequenza_catalogo": 21,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300102051"
+        ],
+        "definizione_kg": null
+      },
+      "incisione": {
+        "etichetta": "incisione",
+        "percorso_gerarchico": "incisione",
+        "frequenza_catalogo": 21,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300041340",
+          "http://vocab.getty.edu/aat/300053829"
+        ],
+        "definizione_kg": null
+      },
+      "agricoltura": {
+        "etichetta": "agricoltura",
+        "percorso_gerarchico": "agricoltura",
+        "frequenza_catalogo": 1479,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/5886"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: settore primario; ambito: 1621 struttura economica"
+      },
+      "uva": {
+        "etichetta": "uva",
+        "percorso_gerarchico": "agricoltura > uva",
+        "frequenza_catalogo": 78,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2888"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: frutto; ambito: 6006 prodotto vegetale"
+      },
+      "grano": {
+        "etichetta": "grano",
+        "percorso_gerarchico": "agricoltura > grano",
+        "frequenza_catalogo": 29,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4994"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: cereale; ambito: 6006 prodotto vegetale"
+      },
+      "ortaggi": {
+        "etichetta": "ortaggi",
+        "percorso_gerarchico": "agricoltura > ortaggi",
+        "frequenza_catalogo": 26,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1602"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 6006 prodotto vegetale"
+      },
+      "tempo libero": {
+        "etichetta": "tempo libero",
+        "percorso_gerarchico": "tempo libero",
+        "frequenza_catalogo": 1445,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1700"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 2826 vita sociale"
+      },
+      "feste": {
+        "etichetta": "feste",
+        "percorso_gerarchico": "tempo libero > feste",
+        "frequenza_catalogo": 559,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300380266"
+        ],
+        "definizione_kg": null
+      },
+      "maschere": {
+        "etichetta": "maschere",
+        "percorso_gerarchico": "tempo libero > feste > maschere",
+        "frequenza_catalogo": 34,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300138758"
+        ],
+        "definizione_kg": null
+      },
+      "lotteria": {
+        "etichetta": "lotteria",
+        "percorso_gerarchico": "tempo libero > lotteria",
+        "frequenza_catalogo": 125,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1527"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: gioco; ambito: 2826 vita sociale"
+      },
+      "gioco": {
+        "etichetta": "gioco",
+        "percorso_gerarchico": "tempo libero > gioco",
+        "frequenza_catalogo": 36,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/3334"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: tempo libero; ambito: 2826 vita sociale"
+      },
+      "casinò": {
+        "etichetta": "casinò",
+        "percorso_gerarchico": "tempo libero > casinò",
+        "frequenza_catalogo": 20,
+        "fonti": [
+          "EuroVoc",
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/3335",
+          "http://vocab.getty.edu/aat/300049197"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: gioco; ambito: 2826 vita sociale"
+      },
+      "editoria": {
+        "etichetta": "editoria",
+        "percorso_gerarchico": "editoria",
+        "frequenza_catalogo": 810,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/667"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industria delle comunicazioni; ambito: 3226 comunicazione"
+      },
+      "quotidiano": {
+        "etichetta": "quotidiano",
+        "percorso_gerarchico": "editoria > quotidiano",
+        "frequenza_catalogo": 273,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4144"
+        ],
+        "definizione_kg": "[EuroVoc] pubblicazione generalmente quotidiana il cui contenuto non è limitato a un settore specifico e che contiene informazioni e notizie di attualità; concetto padre: documento; ambito: 3221 documentazione"
+      },
+      "libro": {
+        "etichetta": "libro",
+        "percorso_gerarchico": "editoria > libro",
+        "frequenza_catalogo": 218,
+        "fonti": [
+          "EuroVoc",
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1392",
+          "http://vocab.getty.edu/aat/300028051"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industria delle comunicazioni; ambito: 3226 comunicazione"
+      },
+      "costume": {
+        "etichetta": "costume",
+        "percorso_gerarchico": "editoria > costume",
+        "frequenza_catalogo": 39,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300266810"
+        ],
+        "definizione_kg": null
+      },
+      "letteratura": {
+        "etichetta": "letteratura",
+        "percorso_gerarchico": "editoria > letteratura",
+        "frequenza_catalogo": 93,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1680"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione"
+      },
+      "periodico": {
+        "etichetta": "periodico",
+        "percorso_gerarchico": "editoria > periodico",
+        "frequenza_catalogo": 79,
+        "fonti": [
+          "EuroVoc",
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4139",
+          "http://vocab.getty.edu/aat/300026657"
+        ],
+        "definizione_kg": "[EuroVoc] materiali su qualsiasi supporto pubblicati con lo stesso titolo in una successione di parti distinte, solitamente numerate (o datate), che escono a intervalli regolari o irregolari senza conclusione predeterminata; concetto padre: documento; ambito: 3221 documentazione"
+      },
+      "arte": {
+        "etichetta": "arte",
+        "percorso_gerarchico": "editoria > arte",
+        "frequenza_catalogo": 67,
+        "fonti": [
+          "EuroVoc",
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2688",
+          "http://vocab.getty.edu/aat/300054138"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 2831 cultura e religione"
+      },
+      "cultura": {
+        "etichetta": "cultura",
+        "percorso_gerarchico": "editoria > cultura",
+        "frequenza_catalogo": 25,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/317"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 2831 cultura e religione"
+      },
+      "trasmissione radiofonica": {
+        "etichetta": "trasmissione radiofonica",
+        "percorso_gerarchico": "trasmissione radiofonica",
+        "frequenza_catalogo": 19,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2883"
+        ],
+        "definizione_kg": "[EuroVoc] distribuzione di contenuti audio o video a un pubblico che si trova in sedi diverse; concetto padre: mezzo di comunicazione di massa; ambito: 3226 comunicazione"
+      },
+      "propaganda politica": {
+        "etichetta": "propaganda politica",
+        "percorso_gerarchico": "propaganda politica",
+        "frequenza_catalogo": 36,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/7385"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: politica; ambito: 0431 vita politica e sicurezza pubblica"
+      },
+      "televisione": {
+        "etichetta": "televisione",
+        "percorso_gerarchico": "televisione",
+        "frequenza_catalogo": 22,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4432"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: mezzo di comunicazione di massa; ambito: 3226 comunicazione"
+      },
+      "amministrazione comunale": {
+        "etichetta": "amministrazione comunale",
+        "percorso_gerarchico": "amministrazione comunale",
+        "frequenza_catalogo": 358,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/68"
+        ],
+        "definizione_kg": "[EuroVoc] Da utilizzare unicamente per le amministrazioni e autorità locali. Da non confondersi con i descrittori «ente pubblico territoriale» o «ente locale».; concetto padre: pubblica amministrazione; ambito: 0436 potere esecutivo e amministrazione pubblica"
+      },
+      "amministrazione regionale": {
+        "etichetta": "amministrazione regionale",
+        "percorso_gerarchico": "amministrazione regionale",
+        "frequenza_catalogo": 165,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/5120"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: pubblica amministrazione; ambito: 0436 potere esecutivo e amministrazione pubblica"
+      },
+      "amministrazione provinciale": {
+        "etichetta": "amministrazione provinciale",
+        "percorso_gerarchico": "amministrazione provinciale",
+        "frequenza_catalogo": 133,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/68"
+        ],
+        "definizione_kg": "[EuroVoc] Da utilizzare unicamente per le amministrazioni e autorità locali. Da non confondersi con i descrittori «ente pubblico territoriale» o «ente locale».; concetto padre: pubblica amministrazione; ambito: 0436 potere esecutivo e amministrazione pubblica"
+      },
+      "amministrazione centrale": {
+        "etichetta": "amministrazione centrale",
+        "percorso_gerarchico": "amministrazione centrale",
+        "frequenza_catalogo": 515,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/38"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: pubblica amministrazione; ambito: 0436 potere esecutivo e amministrazione pubblica"
+      },
+      "ministero": {
+        "etichetta": "ministero",
+        "percorso_gerarchico": "amministrazione centrale > ministero",
+        "frequenza_catalogo": 29,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/5116"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: amministrazione centrale; ambito: 0436 potere esecutivo e amministrazione pubblica"
+      },
+      "forze armate": {
+        "etichetta": "forze armate",
+        "percorso_gerarchico": "forze armate",
+        "frequenza_catalogo": 162,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2628"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 0821 difesa"
+      },
+      "difesa nazionale": {
+        "etichetta": "difesa nazionale",
+        "percorso_gerarchico": "difesa nazionale",
+        "frequenza_catalogo": 161,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2464"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 0821 difesa"
+      },
+      "esercito": {
+        "etichetta": "esercito",
+        "percorso_gerarchico": "difesa nazionale > esercito",
+        "frequenza_catalogo": 93,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2628"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 0821 difesa"
+      },
+      "aviazione": {
+        "etichetta": "aviazione",
+        "percorso_gerarchico": "difesa nazionale > aviazione",
+        "frequenza_catalogo": 39,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4505"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 4826 trasporti aerei e spaziali"
+      },
+      "industria chimica": {
+        "etichetta": "industria chimica",
+        "percorso_gerarchico": "industria chimica",
+        "frequenza_catalogo": 1201,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1362"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 6811 chimica"
+      },
+      "sapone": {
+        "etichetta": "sapone",
+        "percorso_gerarchico": "industria chimica > sapone",
+        "frequenza_catalogo": 127,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2744"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industria cosmetica; ambito: 6811 chimica"
+      },
+      "concime": {
+        "etichetta": "concime",
+        "percorso_gerarchico": "industria chimica > concime",
+        "frequenza_catalogo": 46,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/764"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: mezzo di produzione agricola; ambito: 5626 mezzo di produzione agricola"
+      },
+      "cosmetici": {
+        "etichetta": "cosmetici",
+        "percorso_gerarchico": "industria chimica > cosmetici",
+        "frequenza_catalogo": 100,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2744"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industria cosmetica; ambito: 6811 chimica"
+      },
+      "vernice": {
+        "etichetta": "vernice",
+        "percorso_gerarchico": "industria chimica > vernice",
+        "frequenza_catalogo": 23,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/3811"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industria chimica di base; ambito: 6811 chimica"
+      },
+      "insetticida": {
+        "etichetta": "insetticida",
+        "percorso_gerarchico": "industria chimica > insetticida",
+        "frequenza_catalogo": 67,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/5227"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: prodotto fitosanitario; ambito: 5626 mezzo di produzione agricola"
+      },
+      "mostra d'arte": {
+        "etichetta": "mostra d'arte",
+        "percorso_gerarchico": "mostra d'arte",
+        "frequenza_catalogo": 471,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1780"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: politica culturale; ambito: 2831 cultura e religione"
+      },
+      "ceramica": {
+        "etichetta": "ceramica",
+        "percorso_gerarchico": "mostra d'arte > ceramica",
+        "frequenza_catalogo": 17,
+        "fonti": [
+          "EuroVoc",
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/5359",
+          "http://vocab.getty.edu/aat/300235507"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 6846 industrie varie"
+      },
+      "industria meccanica": {
+        "etichetta": "industria meccanica",
+        "percorso_gerarchico": "industria meccanica",
+        "frequenza_catalogo": 1096,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1410"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 6821 industria meccanica"
+      },
+      "automobile": {
+        "etichetta": "automobile",
+        "percorso_gerarchico": "industria meccanica > automobile",
+        "frequenza_catalogo": 214,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4261"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: parco automobilistico; ambito: 4816 trasporti terrestri"
+      },
+      "bicicletta": {
+        "etichetta": "bicicletta",
+        "percorso_gerarchico": "industria meccanica > bicicletta",
+        "frequenza_catalogo": 191,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4653"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: trasporto stradale; ambito: 4816 trasporti terrestri"
+      },
+      "motocicletta": {
+        "etichetta": "motocicletta",
+        "percorso_gerarchico": "industria meccanica > motocicletta",
+        "frequenza_catalogo": 69,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4653"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: trasporto stradale; ambito: 4816 trasporti terrestri"
+      },
+      "motore": {
+        "etichetta": "motore",
+        "percorso_gerarchico": "industria meccanica > motore",
+        "frequenza_catalogo": 26,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1994"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: macchina; ambito: 6821 industria meccanica"
+      },
+      "trattore": {
+        "etichetta": "trattore",
+        "percorso_gerarchico": "industria meccanica > trattore",
+        "frequenza_catalogo": 25,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4476"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: macchina agricola; ambito: 5626 mezzo di produzione agricola"
+      },
+      "musica": {
+        "etichetta": "musica",
+        "percorso_gerarchico": "musica",
+        "frequenza_catalogo": 586,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2023"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione"
+      },
+      "concerto": {
+        "etichetta": "concerto",
+        "percorso_gerarchico": "musica > concerto",
+        "frequenza_catalogo": 166,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2810"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione"
+      },
+      "teatro": {
+        "etichetta": "teatro",
+        "percorso_gerarchico": "teatro",
+        "frequenza_catalogo": 567,
+        "fonti": [
+          "EuroVoc",
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2810",
+          "http://vocab.getty.edu/aat/300007117"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione"
+      },
+      "danza": {
+        "etichetta": "danza",
+        "percorso_gerarchico": "teatro > danza",
+        "frequenza_catalogo": 45,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2810"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione"
+      },
+      "balletto": {
+        "etichetta": "balletto",
+        "percorso_gerarchico": "teatro > balletto",
+        "frequenza_catalogo": 31,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2810"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione"
+      },
+      "operetta": {
+        "etichetta": "operetta",
+        "percorso_gerarchico": "teatro > operetta",
+        "frequenza_catalogo": 21,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300417594"
+        ],
+        "definizione_kg": null
+      },
+      "circo": {
+        "etichetta": "circo",
+        "percorso_gerarchico": "circo",
+        "frequenza_catalogo": 61,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2810"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione"
+      },
+      "esposizioni": {
+        "etichetta": "esposizioni",
+        "percorso_gerarchico": "esposizioni",
+        "frequenza_catalogo": 835,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300054766"
+        ],
+        "definizione_kg": null
+      },
+      "arti decorative": {
+        "etichetta": "arti decorative",
+        "percorso_gerarchico": "esposizioni > arti decorative",
+        "frequenza_catalogo": 24,
+        "fonti": [
+          "EuroVoc",
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4837",
+          "http://vocab.getty.edu/aat/300054168"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione"
+      },
+      "industria tessile": {
+        "etichetta": "industria tessile",
+        "percorso_gerarchico": "industria tessile",
+        "frequenza_catalogo": 629,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1418"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 6841 industria del cuoio e dei prodotti tessili"
+      },
+      "tessuti": {
+        "etichetta": "tessuti",
+        "percorso_gerarchico": "industria tessile > tessuti",
+        "frequenza_catalogo": 125,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300162391"
+        ],
+        "definizione_kg": null
+      },
+      "lana": {
+        "etichetta": "lana",
+        "percorso_gerarchico": "industria tessile > lana",
+        "frequenza_catalogo": 49,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1564"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: prodotto animale; ambito: 6011 prodotto animale"
+      },
+      "abbigliamento": {
+        "etichetta": "abbigliamento",
+        "percorso_gerarchico": "abbigliamento",
+        "frequenza_catalogo": 488,
+        "fonti": [
+          "EuroVoc",
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4680",
+          "http://vocab.getty.edu/aat/300266639",
+          "http://vocab.getty.edu/aat/300209261"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industria dell'abbigliamento; ambito: 6841 industria del cuoio e dei prodotti tessili"
+      },
+      "impermeabile": {
+        "etichetta": "impermeabile",
+        "percorso_gerarchico": "abbigliamento > impermeabile",
+        "frequenza_catalogo": 69,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300209850"
+        ],
+        "definizione_kg": null
+      },
+      "biancheria intima": {
+        "etichetta": "biancheria intima",
+        "percorso_gerarchico": "abbigliamento > biancheria intima",
+        "frequenza_catalogo": 45,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300209267"
+        ],
+        "definizione_kg": null
+      },
+      "maglieria": {
+        "etichetta": "maglieria",
+        "percorso_gerarchico": "abbigliamento > maglieria",
+        "frequenza_catalogo": 23,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/5024"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industria tessile; ambito: 6841 industria del cuoio e dei prodotti tessili"
+      },
+      "cappotto": {
+        "etichetta": "cappotto",
+        "percorso_gerarchico": "abbigliamento > cappotto",
+        "frequenza_catalogo": 18,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300046143"
+        ],
+        "definizione_kg": null
+      },
+      "pantaloni": {
+        "etichetta": "pantaloni",
+        "percorso_gerarchico": "abbigliamento > pantaloni",
+        "frequenza_catalogo": 18,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300209935"
+        ],
+        "definizione_kg": null
+      },
+      "giacca": {
+        "etichetta": "giacca",
+        "percorso_gerarchico": "abbigliamento > giacca",
+        "frequenza_catalogo": 17,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300046167"
+        ],
+        "definizione_kg": null
+      },
+      "allevamento": {
+        "etichetta": "allevamento",
+        "percorso_gerarchico": "allevamento",
+        "frequenza_catalogo": 424,
+        "fonti": [
+          "EuroVoc",
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/711",
+          "http://vocab.getty.edu/aat/300254388"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 5631 attività agricola"
+      },
+      "cavallo": {
+        "etichetta": "cavallo",
+        "percorso_gerarchico": "allevamento > cavallo",
+        "frequenza_catalogo": 65,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/842"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: bestiame; ambito: 5626 mezzo di produzione agricola"
+      },
+      "pollame": {
+        "etichetta": "pollame",
+        "percorso_gerarchico": "allevamento > pollame",
+        "frequenza_catalogo": 49,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4743"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: produzione animale; ambito: 5631 attività agricola"
+      },
+      "banche": {
+        "etichetta": "banche",
+        "percorso_gerarchico": "banche",
+        "frequenza_catalogo": 250,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300410327"
+        ],
+        "definizione_kg": null
+      },
+      "politica": {
+        "etichetta": "politica",
+        "percorso_gerarchico": "politica",
+        "frequenza_catalogo": 299,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4704"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 0431 vita politica e sicurezza pubblica"
+      },
+      "partiti politici": {
+        "etichetta": "partiti politici",
+        "percorso_gerarchico": "politica > partiti politici",
+        "frequenza_catalogo": 178,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2258"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 0411 partito politico"
+      },
+      "musei": {
+        "etichetta": "musei",
+        "percorso_gerarchico": "musei",
+        "frequenza_catalogo": 130,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300312281"
+        ],
+        "definizione_kg": null
+      },
+      "industria della gomma": {
+        "etichetta": "industria della gomma",
+        "percorso_gerarchico": "industria della gomma",
+        "frequenza_catalogo": 251,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1387"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industria chimica; ambito: 6811 chimica"
+      },
+      "pneumatico": {
+        "etichetta": "pneumatico",
+        "percorso_gerarchico": "industria della gomma > pneumatico",
+        "frequenza_catalogo": 48,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2430"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industria della gomma; ambito: 6811 chimica"
+      },
+      "istruzione": {
+        "etichetta": "istruzione",
+        "percorso_gerarchico": "istruzione",
+        "frequenza_catalogo": 249,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/668"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 3206 istruzione"
+      },
+      "università": {
+        "etichetta": "università",
+        "percorso_gerarchico": "istruzione > università",
+        "frequenza_catalogo": 69,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4151"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: insegnamento superiore; ambito: 3211 insegnamento"
+      },
+      "riscaldamento": {
+        "etichetta": "riscaldamento",
+        "percorso_gerarchico": "riscaldamento",
+        "frequenza_catalogo": 62,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/5503"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: attrezzatura edile; ambito: 6831 edilizia e lavori pubblici"
+      },
+      "industria farmaceutica": {
+        "etichetta": "industria farmaceutica",
+        "percorso_gerarchico": "industria farmaceutica",
+        "frequenza_catalogo": 231,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1415"
+        ],
+        "definizione_kg": "[EuroVoc] Comprende lo sviluppo, la produzione, la distribuzione e la commercializzazione di farmaci e medicinali.; ambito: 2841 salute"
+      },
+      "governo": {
+        "etichetta": "governo",
+        "percorso_gerarchico": "governo",
+        "frequenza_catalogo": 59,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1172"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: esecutivo; ambito: 0436 potere esecutivo e amministrazione pubblica"
+      },
+      "re": {
+        "etichetta": "re",
+        "percorso_gerarchico": "re",
+        "frequenza_catalogo": 35,
+        "fonti": [
+          "EuroVoc",
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/5805",
+          "http://vocab.getty.edu/aat/300025481"
+        ],
+        "definizione_kg": "[EuroVoc] Da non confondere con \"presidente dell'istituzione\"; concetto padre: istituzione politica; ambito: 0406 quadro politico"
+      },
+      "industria petrolifera": {
+        "etichetta": "industria petrolifera",
+        "percorso_gerarchico": "industria petrolifera",
+        "frequenza_catalogo": 192,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1414"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 6616 industria petrolifera"
+      },
+      "derivati del petrolio": {
+        "etichetta": "derivati del petrolio",
+        "percorso_gerarchico": "industria petrolifera > derivati del petrolio",
+        "frequenza_catalogo": 113,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2772"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: petrolchimica; ambito: 6616 industria petrolifera"
+      },
+      "benzina": {
+        "etichetta": "benzina",
+        "percorso_gerarchico": "industria petrolifera > benzina",
+        "frequenza_catalogo": 44,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/3771"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: carburante; ambito: 6616 industria petrolifera"
+      },
+      "industria del tabacco": {
+        "etichetta": "industria del tabacco",
+        "percorso_gerarchico": "industria del tabacco",
+        "frequenza_catalogo": 161,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1395"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industria agroalimentare; ambito: 6031 industria agro-alimentare"
+      },
+      "sigaretta": {
+        "etichetta": "sigaretta",
+        "percorso_gerarchico": "industria del tabacco > sigaretta",
+        "frequenza_catalogo": 35,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1395"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industria agroalimentare; ambito: 6031 industria agro-alimentare"
+      },
+      "industria elettrica": {
+        "etichetta": "industria elettrica",
+        "percorso_gerarchico": "industria elettrica",
+        "frequenza_catalogo": 156,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/3783"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 6621 industria nucleare ed elettrica"
+      },
+      "illuminazione": {
+        "etichetta": "illuminazione",
+        "percorso_gerarchico": "industria elettrica > illuminazione",
+        "frequenza_catalogo": 76,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/626"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: attrezzatura edile; ambito: 6831 edilizia e lavori pubblici"
+      },
+      "lampadina": {
+        "etichetta": "lampadina",
+        "percorso_gerarchico": "industria elettrica > illuminazione > lampadina",
+        "frequenza_catalogo": 41,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1828"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industria elettrotecnica; ambito: 6826 elettronica ed elettrotecnica"
+      },
+      "frigorifero": {
+        "etichetta": "frigorifero",
+        "percorso_gerarchico": "industria elettrica > frigorifero",
+        "frequenza_catalogo": 21,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/3861"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industria elettrotecnica; ambito: 6826 elettronica ed elettrotecnica"
+      },
+      "industria della carta": {
+        "etichetta": "industria della carta",
+        "percorso_gerarchico": "industria della carta",
+        "frequenza_catalogo": 147,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1375"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industria del legno; ambito: 6836 industria del legno"
+      },
+      "industria elettronica": {
+        "etichetta": "industria elettronica",
+        "percorso_gerarchico": "industria elettronica",
+        "frequenza_catalogo": 146,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1400"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 6826 elettronica ed elettrotecnica"
+      },
+      "televisore": {
+        "etichetta": "televisore",
+        "percorso_gerarchico": "industria elettronica > televisore",
+        "frequenza_catalogo": 24,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/2185"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: materiale audiovisivo; ambito: 3226 comunicazione"
+      },
+      "guerra": {
+        "etichetta": "guerra",
+        "percorso_gerarchico": "guerra",
+        "frequenza_catalogo": 136,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1210"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: conflitto internazionale; ambito: 0816 sicurezza internazionale"
+      },
+      "prima guerra mondiale": {
+        "etichetta": "prima guerra mondiale",
+        "percorso_gerarchico": "guerra > prima guerra mondiale",
+        "frequenza_catalogo": 45,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/7213"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: guerra; ambito: 0816 sicurezza internazionale"
+      },
+      "seconda guerra mondiale": {
+        "etichetta": "seconda guerra mondiale",
+        "percorso_gerarchico": "guerra > seconda guerra mondiale",
+        "frequenza_catalogo": 41,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/7214"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: guerra; ambito: 0816 sicurezza internazionale"
+      },
+      "industria calzaturiera": {
+        "etichetta": "industria calzaturiera",
+        "percorso_gerarchico": "industria calzaturiera",
+        "frequenza_catalogo": 121,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1368"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industria del cuoio; ambito: 6841 industria del cuoio e dei prodotti tessili"
+      },
+      "scarpe": {
+        "etichetta": "scarpe",
+        "percorso_gerarchico": "industria calzaturiera > scarpe",
+        "frequenza_catalogo": 55,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300046065"
+        ],
+        "definizione_kg": null
+      },
+      "sindacato": {
+        "etichetta": "sindacato",
+        "percorso_gerarchico": "sindacato",
+        "frequenza_catalogo": 87,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/3575"
+        ],
+        "definizione_kg": "[EuroVoc] Organizzazione dei lavoratori, generalmente non limitata ad una sola impresa, istituita con il fine di proteggere e/o migliorare, attraverso un'azione collettiva, la posizione economica e sociale dei suoi aderenti.; concetto padre: parti sociali; ambito: 4426 rapporti di lavoro e diritto del lavoro"
+      },
+      "industria metallurgica": {
+        "etichetta": "industria metallurgica",
+        "percorso_gerarchico": "industria metallurgica",
+        "frequenza_catalogo": 73,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/3820"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 6816 metallurgia e siderurgia"
+      },
+      "pesca": {
+        "etichetta": "pesca",
+        "percorso_gerarchico": "pesca",
+        "frequenza_catalogo": 71,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1372"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 5641 pesca"
+      },
+      "ristorante": {
+        "etichetta": "ristorante",
+        "percorso_gerarchico": "ristorante",
+        "frequenza_catalogo": 37,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1373"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: turismo; ambito: 2826 vita sociale"
+      },
+      "previdenza sociale": {
+        "etichetta": "previdenza sociale",
+        "percorso_gerarchico": "previdenza sociale",
+        "frequenza_catalogo": 56,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/4050"
+        ],
+        "definizione_kg": "[EuroVoc] ambito: 2836 protezione sociale"
+      },
+      "pianoforte": {
+        "etichetta": "pianoforte",
+        "percorso_gerarchico": "pianoforte",
+        "frequenza_catalogo": 18,
+        "fonti": [
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://vocab.getty.edu/aat/300042909"
+        ],
+        "definizione_kg": null
+      },
+      "pelletteria": {
+        "etichetta": "pelletteria",
+        "percorso_gerarchico": "pelletteria",
+        "frequenza_catalogo": 48,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/3886"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industria del cuoio; ambito: 6841 industria del cuoio e dei prodotti tessili"
+      },
+      "cuoio": {
+        "etichetta": "cuoio",
+        "percorso_gerarchico": "pelletteria > cuoio",
+        "frequenza_catalogo": 20,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/315"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industria del cuoio; ambito: 6841 industria del cuoio e dei prodotti tessili"
+      },
+      "industria ottica": {
+        "etichetta": "industria ottica",
+        "percorso_gerarchico": "industria ottica",
+        "frequenza_catalogo": 31,
+        "fonti": [
+          "EuroVoc"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1413"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: meccanica di precisione; ambito: 6821 industria meccanica"
+      },
+      "macchina fotografica": {
+        "etichetta": "macchina fotografica",
+        "percorso_gerarchico": "industria ottica > macchina fotografica",
+        "frequenza_catalogo": 17,
+        "fonti": [
+          "EuroVoc",
+          "Getty AAT"
+        ],
+        "uri_ufficiali": [
+          "http://eurovoc.europa.eu/1416",
+          "http://vocab.getty.edu/aat/300022636"
+        ],
+        "definizione_kg": "[EuroVoc] concetto padre: industrie varie; ambito: 6846 industrie varie"
+      }
+    },
+    "prompt_block": "- turismo (turismo): [EuroVoc] concetto padre: tempo libero; ambito: 2826 vita sociale\n- industria alimentare (industria alimentare): [EuroVoc] ambito: 6031 industria agro-alimentare\n- sport (sport): [EuroVoc] concetto padre: tempo libero; ambito: 2826 vita sociale\n- agricoltura (agricoltura): [EuroVoc] concetto padre: settore primario; ambito: 1621 struttura economica\n- tempo libero (tempo libero): [EuroVoc] ambito: 2826 vita sociale\n- artigianato (artigianato): [EuroVoc] concetto padre: struttura industriale; ambito: 6806 politiche e strutture industriali\n- industria chimica (industria chimica): [EuroVoc] ambito: 6811 chimica\n- industria meccanica (industria meccanica): [EuroVoc] ambito: 6821 industria meccanica\n- trasporto terrestre (trasporto terrestre): [EuroVoc] ambito: 4816 trasporti terrestri\n- montagna (turismo > montagna): [EuroVoc] concetto padre: ambiente geofisico; ambito: 5211 ambiente naturale\n- esposizioni (esposizioni)\n- editoria (editoria): [EuroVoc] concetto padre: industria delle comunicazioni; ambito: 3226 comunicazione\n- industria tessile (industria tessile): [EuroVoc] ambito: 6841 industria del cuoio e dei prodotti tessili\n- musica (musica): [EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione\n- teatro (teatro): [EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione\n- feste (tempo libero > feste)\n- trasporto marittimo (trasporto marittimo): [EuroVoc] ambito: 4821 trasporti marittimi e fluviali\n- amministrazione centrale (amministrazione centrale): [EuroVoc] concetto padre: pubblica amministrazione; ambito: 0436 potere esecutivo e amministrazione pubblica\n- mare (turismo > mare): [EuroVoc] concetto padre: ambiente geofisico; ambito: 5211 ambiente naturale\n- compagnia di navigazione (trasporto marittimo > compagnia di navigazione): [EuroVoc] ambito: 4821 trasporti marittimi e fluviali\n- abbigliamento (abbigliamento): [EuroVoc] concetto padre: industria dell'abbigliamento; ambito: 6841 industria del cuoio e dei prodotti tessili\n- mostra d'arte (mostra d'arte): [EuroVoc] concetto padre: politica culturale; ambito: 2831 cultura e religione\n- allevamento (allevamento): [EuroVoc] ambito: 5631 attività agricola\n- pittura (pittura): [EuroVoc] concetto padre: belle arti; ambito: 2831 cultura e religione\n- amministrazione comunale (amministrazione comunale): [EuroVoc] Da utilizzare unicamente per le amministrazioni e autorità locali. Da non confondersi con i descrittori «ente pubblico territoriale» o «ente locale».; concetto padre: pubblica amministrazione; ambito: 0436 potere esecutivo e amministrazione pubblica\n- celebrazioni (celebrazioni)\n- trasporto aereo (trasporto aereo): [EuroVoc] ambito: 4826 trasporti aerei e spaziali\n- politica (politica): [EuroVoc] ambito: 0431 vita politica e sicurezza pubblica\n- quotidiano (editoria > quotidiano): [EuroVoc] pubblicazione generalmente quotidiana il cui contenuto non è limitato a un settore specifico e che contiene informazioni e notizie di attualità; concetto padre: documento; ambito: 3221 documentazione\n- industria della gomma (industria della gomma): [EuroVoc] concetto padre: industria chimica; ambito: 6811 chimica\n- banche (banche)\n- istruzione (istruzione): [EuroVoc] ambito: 3206 istruzione\n- industria farmaceutica (industria farmaceutica): [EuroVoc] Comprende lo sviluppo, la produzione, la distribuzione e la commercializzazione di farmaci e medicinali.; ambito: 2841 salute\n- lago (turismo > lago): [EuroVoc] concetto padre: ambiente geofisico; ambito: 5211 ambiente naturale\n- libro (editoria > libro): [EuroVoc] concetto padre: industria delle comunicazioni; ambito: 3226 comunicazione\n- automobile (industria meccanica > automobile): [EuroVoc] concetto padre: parco automobilistico; ambito: 4816 trasporti terrestri\n- città (turismo > città): [EuroVoc] concetto padre: agglomerato urbano; ambito: 2846 urbanistica e edilizia\n- industria petrolifera (industria petrolifera): [EuroVoc] ambito: 6616 industria petrolifera\n- bicicletta (industria meccanica > bicicletta): [EuroVoc] concetto padre: trasporto stradale; ambito: 4816 trasporti terrestri\n- partiti politici (politica > partiti politici): [EuroVoc] ambito: 0411 partito politico\n- scultura (pittura > scultura): [EuroVoc] concetto padre: belle arti; ambito: 2831 cultura e religione\n- concerto (musica > concerto): [EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione\n- amministrazione regionale (amministrazione regionale): [EuroVoc] concetto padre: pubblica amministrazione; ambito: 0436 potere esecutivo e amministrazione pubblica\n- forze armate (forze armate): [EuroVoc] ambito: 0821 difesa\n- difesa nazionale (difesa nazionale): [EuroVoc] ambito: 0821 difesa\n- industria del tabacco (industria del tabacco): [EuroVoc] concetto padre: industria agroalimentare; ambito: 6031 industria agro-alimentare\n- birra (industria alimentare > birra): [EuroVoc] concetto padre: bevanda alcolica; ambito: 6021 bevande e zucchero\n- industria elettrica (industria elettrica): [EuroVoc] ambito: 6621 industria nucleare ed elettrica\n- vino (industria alimentare > vino): [EuroVoc] concetto padre: bevanda alcolica; ambito: 6021 bevande e zucchero\n- industria della carta (industria della carta): [EuroVoc] concetto padre: industria del legno; ambito: 6836 industria del legno\n- industria elettronica (industria elettronica): [EuroVoc] ambito: 6826 elettronica ed elettrotecnica\n- guerra (guerra): [EuroVoc] concetto padre: conflitto internazionale; ambito: 0816 sicurezza internazionale\n- alberghi (turismo > alberghi)\n- amministrazione provinciale (amministrazione provinciale): [EuroVoc] Da utilizzare unicamente per le amministrazioni e autorità locali. Da non confondersi con i descrittori «ente pubblico territoriale» o «ente locale».; concetto padre: pubblica amministrazione; ambito: 0436 potere esecutivo e amministrazione pubblica\n- dolciumi (industria alimentare > dolciumi): [EuroVoc] concetto padre: prodotto alimentare complesso; ambito: 6026 prodotto alimentare\n- acqua minerale (industria alimentare > acqua minerale): [EuroVoc] concetto padre: bevanda analcolica; ambito: 6021 bevande e zucchero\n- musei (musei)\n- linea ferroviaria (trasporto terrestre > linea ferroviaria): [EuroVoc] concetto padre: trasporto ferroviario; ambito: 4816 trasporti terrestri\n- sapone (industria chimica > sapone): [EuroVoc] concetto padre: industria cosmetica; ambito: 6811 chimica\n- lotteria (tempo libero > lotteria): [EuroVoc] concetto padre: gioco; ambito: 2826 vita sociale\n- tessuti (industria tessile > tessuti)\n- hotel (turismo > hotel)\n- industria calzaturiera (industria calzaturiera): [EuroVoc] concetto padre: industria del cuoio; ambito: 6841 industria del cuoio e dei prodotti tessili\n- derivati del petrolio (industria petrolifera > derivati del petrolio): [EuroVoc] concetto padre: petrolchimica; ambito: 6616 industria petrolifera\n- pasticceria (industria alimentare > pasticceria): [EuroVoc] concetto padre: industria alimentare; ambito: 6031 industria agro-alimentare\n- cosmetici (industria chimica > cosmetici): [EuroVoc] concetto padre: industria cosmetica; ambito: 6811 chimica\n- treno (trasporto terrestre > treno): [EuroVoc] concetto padre: trasporto ferroviario; ambito: 4816 trasporti terrestri\n- formaggio (industria alimentare > formaggio): [EuroVoc] concetto padre: prodotto lattiero-caseario; ambito: 6016 prodotto agricolo trasformato\n- architettura (architettura): [EuroVoc] concetto padre: belle arti; ambito: 2831 cultura e religione\n- letteratura (editoria > letteratura): [EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione\n- esercito (difesa nazionale > esercito): [EuroVoc] ambito: 0821 difesa\n- fotografia (fotografia): [EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione | [EuroVoc] concetto padre: documento; ambito: 3221 documentazione\n- vino spumante (industria alimentare > vino spumante): [EuroVoc] concetto padre: vino; ambito: 6021 bevande e zucchero\n- sindacato (sindacato): [EuroVoc] Organizzazione dei lavoratori, generalmente non limitata ad una sola impresa, istituita con il fine di proteggere e/o migliorare, attraverso un'azione collettiva, la posizione economica e sociale dei suoi aderenti.; concetto padre: parti sociali; ambito: 4426 rapporti di lavoro e diritto del lavoro\n- periodico (editoria > periodico): [EuroVoc] materiali su qualsiasi supporto pubblicati con lo stesso titolo in una successione di parti distinte, solitamente numerate (o datate), che escono a intervalli regolari o irregolari senza conclusione predeterminata; concetto padre: documento; ambito: 3221 documentazione\n- uva (agricoltura > uva): [EuroVoc] concetto padre: frutto; ambito: 6006 prodotto vegetale\n- caramelle (industria alimentare > dolciumi > caramelle): [EuroVoc] concetto padre: prodotto alimentare complesso; ambito: 6026 prodotto alimentare\n- illuminazione (industria elettrica > illuminazione): [EuroVoc] concetto padre: attrezzatura edile; ambito: 6831 edilizia e lavori pubblici\n- piroscafo (trasporto marittimo > compagnia di navigazione > piroscafo): [EuroVoc] concetto padre: trasporto marittimo; ambito: 4821 trasporti marittimi e fluviali\n- industria metallurgica (industria metallurgica): [EuroVoc] ambito: 6816 metallurgia e siderurgia\n- pesca (pesca): [EuroVoc] ambito: 5641 pesca\n- caffè (industria alimentare > caffè): [EuroVoc] concetto padre: pianta tropicale; ambito: 6006 prodotto vegetale\n- grafica (grafica): [EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione\n- motocicletta (industria meccanica > motocicletta): [EuroVoc] concetto padre: trasporto stradale; ambito: 4816 trasporti terrestri\n- impermeabile (abbigliamento > impermeabile)\n- università (istruzione > università): [EuroVoc] concetto padre: insegnamento superiore; ambito: 3211 insegnamento\n- aeroplano (trasporto aereo > aeroplano): [EuroVoc] concetto padre: flotta aerea; ambito: 4826 trasporti aerei e spaziali\n- arte (editoria > arte): [EuroVoc] ambito: 2831 cultura e religione\n- insetticida (industria chimica > insetticida): [EuroVoc] concetto padre: prodotto fitosanitario; ambito: 5626 mezzo di produzione agricola\n- cavallo (allevamento > cavallo): [EuroVoc] concetto padre: bestiame; ambito: 5626 mezzo di produzione agricola\n- marsala (industria alimentare > marsala): [EuroVoc] concetto padre: vino; ambito: 6021 bevande e zucchero\n- riscaldamento (riscaldamento): [EuroVoc] concetto padre: attrezzatura edile; ambito: 6831 edilizia e lavori pubblici\n- circo (circo): [EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione\n- governo (governo): [EuroVoc] concetto padre: esecutivo; ambito: 0436 potere esecutivo e amministrazione pubblica\n- biscotti (industria alimentare > biscotti): [EuroVoc] concetto padre: prodotto alimentare complesso; ambito: 6026 prodotto alimentare\n- previdenza sociale (previdenza sociale): [EuroVoc] ambito: 2836 protezione sociale\n- scarpe (industria calzaturiera > scarpe)\n- calcio (sport > calcio): [EuroVoc] concetto padre: metallo non ferroso; ambito: 6816 metallurgia e siderurgia\n- cognac (industria alimentare > cognac): [EuroVoc] concetto padre: bevanda alcolica; ambito: 6021 bevande e zucchero\n- cacao (industria alimentare > cacao): [EuroVoc] concetto padre: pianta tropicale; ambito: 6006 prodotto vegetale\n- lana (industria tessile > lana): [EuroVoc] concetto padre: prodotto animale; ambito: 6011 prodotto animale\n- pollame (allevamento > pollame): [EuroVoc] concetto padre: produzione animale; ambito: 5631 attività agricola\n- pneumatico (industria della gomma > pneumatico): [EuroVoc] concetto padre: industria della gomma; ambito: 6811 chimica\n- pelletteria (pelletteria): [EuroVoc] concetto padre: industria del cuoio; ambito: 6841 industria del cuoio e dei prodotti tessili\n- concime (industria chimica > concime): [EuroVoc] concetto padre: mezzo di produzione agricola; ambito: 5626 mezzo di produzione agricola\n- danza (teatro > danza): [EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione\n- biancheria intima (abbigliamento > biancheria intima)\n- prima guerra mondiale (guerra > prima guerra mondiale): [EuroVoc] concetto padre: guerra; ambito: 0816 sicurezza internazionale\n- benzina (industria petrolifera > benzina): [EuroVoc] concetto padre: carburante; ambito: 6616 industria petrolifera\n- olimpiadi (sport > olimpiadi): [EuroVoc] concetto padre: manifestazione sportiva; ambito: 2826 vita sociale\n- cioccolatini (industria alimentare > cioccolatini): [EuroVoc] concetto padre: prodotto alimentare complesso; ambito: 6026 prodotto alimentare\n- lampadina (industria elettrica > illuminazione > lampadina): [EuroVoc] concetto padre: industria elettrotecnica; ambito: 6826 elettronica ed elettrotecnica\n- seconda guerra mondiale (guerra > seconda guerra mondiale): [EuroVoc] concetto padre: guerra; ambito: 0816 sicurezza internazionale\n- aperitivo (industria alimentare > aperitivo): [EuroVoc] concetto padre: bevanda alcolica; ambito: 6021 bevande e zucchero\n- costume (editoria > costume)\n- aviazione (difesa nazionale > aviazione): [EuroVoc] ambito: 4826 trasporti aerei e spaziali\n- ristorante (ristorante): [EuroVoc] concetto padre: turismo; ambito: 2826 vita sociale\n- salumi (industria alimentare > salumi): [EuroVoc] concetto padre: prodotto alimentare complesso; ambito: 6026 prodotto alimentare\n- gioco (tempo libero > gioco): [EuroVoc] concetto padre: tempo libero; ambito: 2826 vita sociale\n- propaganda politica (propaganda politica): [EuroVoc] concetto padre: politica; ambito: 0431 vita politica e sicurezza pubblica\n- re (re): [EuroVoc] Da non confondere con \"presidente dell'istituzione\"; concetto padre: istituzione politica; ambito: 0406 quadro politico\n- sigaretta (industria del tabacco > sigaretta): [EuroVoc] concetto padre: industria agroalimentare; ambito: 6031 industria agro-alimentare\n- maschere (tempo libero > feste > maschere)\n- margarina (industria alimentare > margarina): [EuroVoc] concetto padre: sostanza grassa; ambito: 6016 prodotto agricolo trasformato\n- balletto (teatro > balletto): [EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione\n- industria ottica (industria ottica): [EuroVoc] concetto padre: meccanica di precisione; ambito: 6821 industria meccanica\n- grano (agricoltura > grano): [EuroVoc] concetto padre: cereale; ambito: 6006 prodotto vegetale\n- ministero (amministrazione centrale > ministero): [EuroVoc] concetto padre: amministrazione centrale; ambito: 0436 potere esecutivo e amministrazione pubblica\n- laghi (turismo > laghi)\n- latte (industria alimentare > latte): [EuroVoc] concetto padre: prodotto lattiero-caseario; ambito: 6016 prodotto agricolo trasformato\n- estratto di carne (industria alimentare > estratto di carne): [EuroVoc] concetto padre: prodotto alimentare complesso; ambito: 6026 prodotto alimentare\n- ortaggi (agricoltura > ortaggi): [EuroVoc] ambito: 6006 prodotto vegetale\n- motore (industria meccanica > motore): [EuroVoc] concetto padre: macchina; ambito: 6821 industria meccanica\n- fiume (turismo > fiume): [EuroVoc] concetto padre: ambiente geofisico; ambito: 5211 ambiente naturale\n- disegno (disegno): [EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione\n- cultura (editoria > cultura): [EuroVoc] ambito: 2831 cultura e religione\n- trattore (industria meccanica > trattore): [EuroVoc] concetto padre: macchina agricola; ambito: 5626 mezzo di produzione agricola\n- arti decorative (esposizioni > arti decorative): [EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione\n- televisore (industria elettronica > televisore): [EuroVoc] concetto padre: materiale audiovisivo; ambito: 3226 comunicazione\n- pittore (celebrazioni > pittore): [EuroVoc] concetto padre: arte; ambito: 2831 cultura e religione\n- vernice (industria chimica > vernice): [EuroVoc] concetto padre: industria chimica di base; ambito: 6811 chimica\n- maglieria (abbigliamento > maglieria): [EuroVoc] concetto padre: industria tessile; ambito: 6841 industria del cuoio e dei prodotti tessili\n- burro (industria alimentare > burro): [EuroVoc] concetto padre: prodotto lattiero-caseario; ambito: 6016 prodotto agricolo trasformato\n- televisione (televisione): [EuroVoc] concetto padre: mezzo di comunicazione di massa; ambito: 3226 comunicazione\n- aranciata (industria alimentare > aranciata): [EuroVoc] concetto padre: bevanda analcolica; ambito: 6021 bevande e zucchero\n- design (design)\n- incisione (incisione)\n- operetta (teatro > operetta)\n- frigorifero (industria elettrica > frigorifero): [EuroVoc] concetto padre: industria elettrotecnica; ambito: 6826 elettronica ed elettrotecnica\n- tè (industria alimentare > tè): [EuroVoc] concetto padre: pianta tropicale; ambito: 6006 prodotto vegetale\n- tram (trasporto terrestre > tram): [EuroVoc] concetto padre: trasporto ferroviario; ambito: 4816 trasporti terrestri\n- casinò (tempo libero > casinò): [EuroVoc] concetto padre: gioco; ambito: 2826 vita sociale\n- cuoio (pelletteria > cuoio): [EuroVoc] concetto padre: industria del cuoio; ambito: 6841 industria del cuoio e dei prodotti tessili\n- crociera (turismo > crociera): [EuroVoc] concetto padre: turismo; ambito: 2826 vita sociale\n- gelato (industria alimentare > gelato): [EuroVoc] concetto padre: prodotto lattiero-caseario; ambito: 6016 prodotto agricolo trasformato\n- trasmissione radiofonica (trasmissione radiofonica): [EuroVoc] distribuzione di contenuti audio o video a un pubblico che si trova in sedi diverse; concetto padre: mezzo di comunicazione di massa; ambito: 3226 comunicazione\n- cappotto (abbigliamento > cappotto)\n- pantaloni (abbigliamento > pantaloni)\n- pianoforte (pianoforte)\n- autobus (trasporto terrestre > autobus): [EuroVoc] concetto padre: parco automobilistico; ambito: 4816 trasporti terrestri\n- ceramica (mostra d'arte > ceramica): [EuroVoc] ambito: 6846 industrie varie\n- giacca (abbigliamento > giacca)\n- macchina fotografica (industria ottica > macchina fotografica): [EuroVoc] concetto padre: industrie varie; ambito: 6846 industrie varie"
+  }
+}

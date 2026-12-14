@@ -1,0 +1,18 @@
+# Immagini locali (escluse dal repository)
+immagini/
+*.jpg
+*.jpeg
+*.png
+*.webp
+
+# File grezzi/intermedi nella root con percorsi locali (carichiamo solo dataset_metadati/)
+/manifesti.json
+/manifesti_gerarchia.json
+/subset_bilanciato.json
+/subset_proporzionale.json
+/pool_few_shot.json
+
+# Cache Python e file di sistema
+__pycache__/
+*.pyc
+.DS_Store
