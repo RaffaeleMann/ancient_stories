@@ -39,7 +39,11 @@ Per valutare i modelli in modalità **Zero-Shot** e **Few-Shot** senza contamina
 ├── grounding_vocabolario.json         # Formati di grounding (Flat, Gerarchico, KG-Enriched) + JSON Schema
 ├── conteggio_occorrenze_vocabolario.csv
 ├── report_iccd_e_occorrenze.json
-├── crea_subset.py                     # Script generazione partizioni disgiunte
+├── copertura_ateco_pico.csv           # Confronto empirico con ATECO 2007 e PICO 4.3
+├── confronto_vocabolari_italiani.json
+├── scarica_manifesti.py               # Estrazione schede ArCo e download locale immagini
+├── crea_subset.py                     # Generazione partizioni disgiunte (bilanciato, proporzionale, few-shot)
 ├── verifica_iccd_e_occorrenze.py      # Audit repository ICCD-MiBACT e conteggio frequenze
+├── confronta_vocabolari_italiani.py   # Verifica copertura vocabolari standard italiani (ATECO / PICO)
 ├── prepara_grounding.py               # Estrazione definizioni/relazioni SPARQL e prompt grounding
 └── esporta_metadati_github.py         # Rimozione percorsi locali/immagini per pubblicazione GitHub
