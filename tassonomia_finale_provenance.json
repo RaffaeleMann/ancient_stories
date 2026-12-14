@@ -1,0 +1,2805 @@
+{
+  "descrizione": "Tassonomia gerarchica filtrata: esclusivamente concetti allineati a vocabolari controllati ufficiali",
+  "vocabolari_controllati": [
+    "EuroVoc",
+    "Getty AAT"
+  ],
+  "statistiche": {
+    "nodi_controllati_totali": 163,
+    "radici_controllate": 61,
+    "solo_eurovoc": 124,
+    "solo_getty_aat": 21,
+    "entrambi": 18
+  },
+  "albero_gerarchico": {
+    "turismo": {
+      "frequenza": 4498,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/4470",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "montagna": {
+          "frequenza": 1037,
+          "padre_controllato": "turismo",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/1987",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "mare": {
+          "frequenza": 513,
+          "padre_controllato": "turismo",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/1870",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "lago": {
+          "frequenza": 218,
+          "padre_controllato": "turismo",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/5697",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "città": {
+          "frequenza": 211,
+          "padre_controllato": "turismo",
+          "vocabolari_controllati": [
+            "EuroVoc",
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4709",
+              "relation": "skos:exactMatch"
+            },
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300008389",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "alberghi": {
+          "frequenza": 131,
+          "padre_controllato": "turismo",
+          "vocabolari_controllati": [
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300007166",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "hotel": {
+          "frequenza": 122,
+          "padre_controllato": "turismo",
+          "vocabolari_controllati": [
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300007166",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "laghi": {
+          "frequenza": 28,
+          "padre_controllato": "turismo",
+          "vocabolari_controllati": [
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300008680",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "fiume": {
+          "frequenza": 25,
+          "padre_controllato": "turismo",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/260",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "crociera": {
+          "frequenza": 19,
+          "padre_controllato": "turismo",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4767",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "industria alimentare": {
+      "frequenza": 2712,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/1360",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "cognac": {
+          "frequenza": 51,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/601",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "marsala": {
+          "frequenza": 63,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4720",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "birra": {
+          "frequenza": 157,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4883",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "vino": {
+          "frequenza": 153,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4713",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "acqua minerale": {
+          "frequenza": 130,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/606",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "aranciata": {
+          "frequenza": 21,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/1665",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "vino spumante": {
+          "frequenza": 88,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4722",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "aperitivo": {
+          "frequenza": 39,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2104",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "cioccolatini": {
+          "frequenza": 41,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2749",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "formaggio": {
+          "frequenza": 98,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/1102",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "burro": {
+          "frequenza": 22,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4860",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "latte": {
+          "frequenza": 28,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/1565",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "dolciumi": {
+          "frequenza": 131,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2749",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {
+            "caramelle": {
+              "frequenza": 76,
+              "padre_controllato": "dolciumi",
+              "vocabolari_controllati": [
+                "EuroVoc"
+              ],
+              "alignments": [
+                {
+                  "vocabulary": "EuroVoc",
+                  "scheme_uri": "http://eurovoc.europa.eu/",
+                  "concept_uri": "http://eurovoc.europa.eu/2749",
+                  "relation": "skos:exactMatch"
+                }
+              ],
+              "sottocategorie": {}
+            }
+          }
+        },
+        "pasticceria": {
+          "frequenza": 106,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2277",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "salumi": {
+          "frequenza": 36,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2738",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "biscotti": {
+          "frequenza": 56,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2749",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "estratto di carne": {
+          "frequenza": 28,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2738",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "caffè": {
+          "frequenza": 69,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/5088",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "cacao": {
+          "frequenza": 49,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/5078",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "margarina": {
+          "frequenza": 33,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/1814",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "tè": {
+          "frequenza": 20,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc",
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4454",
+              "relation": "skos:exactMatch"
+            },
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300249828",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "gelato": {
+          "frequenza": 19,
+          "padre_controllato": "industria alimentare",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/303",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "trasporto terrestre": {
+      "frequenza": 1065,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/4539",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "linea ferroviaria": {
+          "frequenza": 127,
+          "padre_controllato": "trasporto terrestre",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/3430",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "treno": {
+          "frequenza": 99,
+          "padre_controllato": "trasporto terrestre",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4657",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "tram": {
+          "frequenza": 20,
+          "padre_controllato": "trasporto terrestre",
+          "vocabolari_controllati": [
+            "EuroVoc",
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4657",
+              "relation": "skos:exactMatch"
+            },
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300312280",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "autobus": {
+          "frequenza": 17,
+          "padre_controllato": "trasporto terrestre",
+          "vocabolari_controllati": [
+            "EuroVoc",
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4197",
+              "relation": "skos:exactMatch"
+            },
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300212677",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "trasporto marittimo": {
+      "frequenza": 519,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/4522",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "compagnia di navigazione": {
+          "frequenza": 513,
+          "padre_controllato": "trasporto marittimo",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4522",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {
+            "piroscafo": {
+              "frequenza": 74,
+              "padre_controllato": "compagnia di navigazione",
+              "vocabolari_controllati": [
+                "EuroVoc"
+              ],
+              "alignments": [
+                {
+                  "vocabulary": "EuroVoc",
+                  "scheme_uri": "http://eurovoc.europa.eu/",
+                  "concept_uri": "http://eurovoc.europa.eu/4827",
+                  "relation": "skos:exactMatch"
+                }
+              ],
+              "sottocategorie": {}
+            }
+          }
+        }
+      }
+    },
+    "trasporto aereo": {
+      "frequenza": 307,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/4505",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "aeroplano": {
+          "frequenza": 67,
+          "padre_controllato": "trasporto aereo",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4438",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "sport": {
+      "frequenza": 1884,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/4245",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "olimpiadi": {
+          "frequenza": 42,
+          "padre_controllato": "sport",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/1530",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "calcio": {
+          "frequenza": 53,
+          "padre_controllato": "sport",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/5304",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "artigianato": {
+      "frequenza": 1229,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc",
+        "Getty AAT"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/3619",
+          "relation": "skos:exactMatch"
+        },
+        {
+          "vocabulary": "Getty AAT",
+          "scheme_uri": "http://vocab.getty.edu/aat/",
+          "concept_uri": "http://vocab.getty.edu/aat/300054704",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "pittura": {
+      "frequenza": 396,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/4112",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "scultura": {
+          "frequenza": 168,
+          "padre_controllato": "pittura",
+          "vocabolari_controllati": [
+            "EuroVoc",
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/5882",
+              "relation": "skos:exactMatch"
+            },
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300047090",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "celebrazioni": {
+      "frequenza": 353,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "Getty AAT"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "Getty AAT",
+          "scheme_uri": "http://vocab.getty.edu/aat/",
+          "concept_uri": "http://vocab.getty.edu/aat/300152441",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "pittore": {
+          "frequenza": 23,
+          "padre_controllato": "celebrazioni",
+          "vocabolari_controllati": [
+            "EuroVoc",
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/3598",
+              "relation": "skos:exactMatch"
+            },
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300025136",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "architettura": {
+      "frequenza": 96,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/2471",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "fotografia": {
+      "frequenza": 90,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/4096",
+          "relation": "skos:exactMatch"
+        },
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/c_cdec6719",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "grafica": {
+      "frequenza": 69,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/4837",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "disegno": {
+      "frequenza": 25,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/4837",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "design": {
+      "frequenza": 21,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "Getty AAT"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "Getty AAT",
+          "scheme_uri": "http://vocab.getty.edu/aat/",
+          "concept_uri": "http://vocab.getty.edu/aat/300102051",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "incisione": {
+      "frequenza": 21,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "Getty AAT"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "Getty AAT",
+          "scheme_uri": "http://vocab.getty.edu/aat/",
+          "concept_uri": "http://vocab.getty.edu/aat/300041340",
+          "relation": "skos:exactMatch"
+        },
+        {
+          "vocabulary": "Getty AAT",
+          "scheme_uri": "http://vocab.getty.edu/aat/",
+          "concept_uri": "http://vocab.getty.edu/aat/300053829",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "agricoltura": {
+      "frequenza": 1479,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/5886",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "uva": {
+          "frequenza": 78,
+          "padre_controllato": "agricoltura",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2888",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "grano": {
+          "frequenza": 29,
+          "padre_controllato": "agricoltura",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4994",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "ortaggi": {
+          "frequenza": 26,
+          "padre_controllato": "agricoltura",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/1602",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "tempo libero": {
+      "frequenza": 1445,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/1700",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "feste": {
+          "frequenza": 559,
+          "padre_controllato": "tempo libero",
+          "vocabolari_controllati": [
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300380266",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {
+            "maschere": {
+              "frequenza": 34,
+              "padre_controllato": "feste",
+              "vocabolari_controllati": [
+                "Getty AAT"
+              ],
+              "alignments": [
+                {
+                  "vocabulary": "Getty AAT",
+                  "scheme_uri": "http://vocab.getty.edu/aat/",
+                  "concept_uri": "http://vocab.getty.edu/aat/300138758",
+                  "relation": "skos:exactMatch"
+                }
+              ],
+              "sottocategorie": {}
+            }
+          }
+        },
+        "lotteria": {
+          "frequenza": 125,
+          "padre_controllato": "tempo libero",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/1527",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "gioco": {
+          "frequenza": 36,
+          "padre_controllato": "tempo libero",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/3334",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "casinò": {
+          "frequenza": 20,
+          "padre_controllato": "tempo libero",
+          "vocabolari_controllati": [
+            "EuroVoc",
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/3335",
+              "relation": "skos:exactMatch"
+            },
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300049197",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "editoria": {
+      "frequenza": 810,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/667",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "quotidiano": {
+          "frequenza": 273,
+          "padre_controllato": "editoria",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4144",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "libro": {
+          "frequenza": 218,
+          "padre_controllato": "editoria",
+          "vocabolari_controllati": [
+            "EuroVoc",
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/1392",
+              "relation": "skos:exactMatch"
+            },
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300028051",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "costume": {
+          "frequenza": 39,
+          "padre_controllato": "editoria",
+          "vocabolari_controllati": [
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300266810",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "letteratura": {
+          "frequenza": 93,
+          "padre_controllato": "editoria",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/1680",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "periodico": {
+          "frequenza": 79,
+          "padre_controllato": "editoria",
+          "vocabolari_controllati": [
+            "EuroVoc",
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4139",
+              "relation": "skos:exactMatch"
+            },
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300026657",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "arte": {
+          "frequenza": 67,
+          "padre_controllato": "editoria",
+          "vocabolari_controllati": [
+            "EuroVoc",
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2688",
+              "relation": "skos:exactMatch"
+            },
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300054138",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "cultura": {
+          "frequenza": 25,
+          "padre_controllato": "editoria",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/317",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "trasmissione radiofonica": {
+      "frequenza": 19,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/2883",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "propaganda politica": {
+      "frequenza": 36,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/7385",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "televisione": {
+      "frequenza": 22,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/4432",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "amministrazione comunale": {
+      "frequenza": 358,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/68",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "amministrazione regionale": {
+      "frequenza": 165,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/5120",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "amministrazione provinciale": {
+      "frequenza": 133,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/68",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "amministrazione centrale": {
+      "frequenza": 514,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/38",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "ministero": {
+          "frequenza": 29,
+          "padre_controllato": "amministrazione centrale",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/5116",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "forze armate": {
+      "frequenza": 162,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/2628",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "difesa nazionale": {
+      "frequenza": 161,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/2464",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "esercito": {
+          "frequenza": 93,
+          "padre_controllato": "difesa nazionale",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2628",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "aviazione": {
+          "frequenza": 39,
+          "padre_controllato": "difesa nazionale",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4505",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "industria chimica": {
+      "frequenza": 1201,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/1362",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "sapone": {
+          "frequenza": 127,
+          "padre_controllato": "industria chimica",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2744",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "concime": {
+          "frequenza": 46,
+          "padre_controllato": "industria chimica",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/764",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "cosmetici": {
+          "frequenza": 100,
+          "padre_controllato": "industria chimica",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2744",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "vernice": {
+          "frequenza": 23,
+          "padre_controllato": "industria chimica",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/3811",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "insetticida": {
+          "frequenza": 67,
+          "padre_controllato": "industria chimica",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/5227",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "mostra d'arte": {
+      "frequenza": 601,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/1780",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "ceramica": {
+          "frequenza": 17,
+          "padre_controllato": "mostra d'arte",
+          "vocabolari_controllati": [
+            "EuroVoc",
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/5359",
+              "relation": "skos:exactMatch"
+            },
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300235507",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "industria meccanica": {
+      "frequenza": 1096,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/1410",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "automobile": {
+          "frequenza": 214,
+          "padre_controllato": "industria meccanica",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4261",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "bicicletta": {
+          "frequenza": 191,
+          "padre_controllato": "industria meccanica",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4653",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "motocicletta": {
+          "frequenza": 69,
+          "padre_controllato": "industria meccanica",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4653",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "motore": {
+          "frequenza": 26,
+          "padre_controllato": "industria meccanica",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/1994",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "trattore": {
+          "frequenza": 25,
+          "padre_controllato": "industria meccanica",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4476",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "musica": {
+      "frequenza": 586,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/2023",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "concerto": {
+          "frequenza": 166,
+          "padre_controllato": "musica",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2810",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "teatro": {
+      "frequenza": 567,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc",
+        "Getty AAT"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/2810",
+          "relation": "skos:exactMatch"
+        },
+        {
+          "vocabulary": "Getty AAT",
+          "scheme_uri": "http://vocab.getty.edu/aat/",
+          "concept_uri": "http://vocab.getty.edu/aat/300007117",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "danza": {
+          "frequenza": 45,
+          "padre_controllato": "teatro",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2810",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "balletto": {
+          "frequenza": 31,
+          "padre_controllato": "teatro",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2810",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "operetta": {
+          "frequenza": 21,
+          "padre_controllato": "teatro",
+          "vocabolari_controllati": [
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300417594",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "circo": {
+      "frequenza": 61,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/2810",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "esposizioni": {
+      "frequenza": 835,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "Getty AAT"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "Getty AAT",
+          "scheme_uri": "http://vocab.getty.edu/aat/",
+          "concept_uri": "http://vocab.getty.edu/aat/300054766",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "arti decorative": {
+          "frequenza": 24,
+          "padre_controllato": "esposizioni",
+          "vocabolari_controllati": [
+            "EuroVoc",
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4837",
+              "relation": "skos:exactMatch"
+            },
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300054168",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "industria tessile": {
+      "frequenza": 629,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/1418",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "tessuti": {
+          "frequenza": 125,
+          "padre_controllato": "industria tessile",
+          "vocabolari_controllati": [
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300162391",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "lana": {
+          "frequenza": 49,
+          "padre_controllato": "industria tessile",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/1564",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "abbigliamento": {
+      "frequenza": 488,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc",
+        "Getty AAT"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/4680",
+          "relation": "skos:exactMatch"
+        },
+        {
+          "vocabulary": "Getty AAT",
+          "scheme_uri": "http://vocab.getty.edu/aat/",
+          "concept_uri": "http://vocab.getty.edu/aat/300266639",
+          "relation": "skos:exactMatch"
+        },
+        {
+          "vocabulary": "Getty AAT",
+          "scheme_uri": "http://vocab.getty.edu/aat/",
+          "concept_uri": "http://vocab.getty.edu/aat/300209261",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "impermeabile": {
+          "frequenza": 69,
+          "padre_controllato": "abbigliamento",
+          "vocabolari_controllati": [
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300209850",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "biancheria intima": {
+          "frequenza": 45,
+          "padre_controllato": "abbigliamento",
+          "vocabolari_controllati": [
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300209267",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "maglieria": {
+          "frequenza": 23,
+          "padre_controllato": "abbigliamento",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/5024",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "cappotto": {
+          "frequenza": 18,
+          "padre_controllato": "abbigliamento",
+          "vocabolari_controllati": [
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300046143",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "pantaloni": {
+          "frequenza": 18,
+          "padre_controllato": "abbigliamento",
+          "vocabolari_controllati": [
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300209935",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "giacca": {
+          "frequenza": 17,
+          "padre_controllato": "abbigliamento",
+          "vocabolari_controllati": [
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300046167",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "allevamento": {
+      "frequenza": 424,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc",
+        "Getty AAT"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/711",
+          "relation": "skos:exactMatch"
+        },
+        {
+          "vocabulary": "Getty AAT",
+          "scheme_uri": "http://vocab.getty.edu/aat/",
+          "concept_uri": "http://vocab.getty.edu/aat/300254388",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "cavallo": {
+          "frequenza": 65,
+          "padre_controllato": "allevamento",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/842",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "pollame": {
+          "frequenza": 49,
+          "padre_controllato": "allevamento",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4743",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "banche": {
+      "frequenza": 250,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "Getty AAT"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "Getty AAT",
+          "scheme_uri": "http://vocab.getty.edu/aat/",
+          "concept_uri": "http://vocab.getty.edu/aat/300410327",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "politica": {
+      "frequenza": 299,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/4704",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "partiti politici": {
+          "frequenza": 178,
+          "padre_controllato": "politica",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2258",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "musei": {
+      "frequenza": 130,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "Getty AAT"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "Getty AAT",
+          "scheme_uri": "http://vocab.getty.edu/aat/",
+          "concept_uri": "http://vocab.getty.edu/aat/300312281",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "industria della gomma": {
+      "frequenza": 251,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/1387",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "pneumatico": {
+          "frequenza": 48,
+          "padre_controllato": "industria della gomma",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2430",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "istruzione": {
+      "frequenza": 249,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/668",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "università": {
+          "frequenza": 69,
+          "padre_controllato": "istruzione",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/4151",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "riscaldamento": {
+      "frequenza": 62,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/5503",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "industria farmaceutica": {
+      "frequenza": 231,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/1415",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "governo": {
+      "frequenza": 59,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/1172",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "re": {
+      "frequenza": 35,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc",
+        "Getty AAT"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/5805",
+          "relation": "skos:exactMatch"
+        },
+        {
+          "vocabulary": "Getty AAT",
+          "scheme_uri": "http://vocab.getty.edu/aat/",
+          "concept_uri": "http://vocab.getty.edu/aat/300025481",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "industria petrolifera": {
+      "frequenza": 192,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/1414",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "derivati del petrolio": {
+          "frequenza": 113,
+          "padre_controllato": "industria petrolifera",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2772",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "benzina": {
+          "frequenza": 44,
+          "padre_controllato": "industria petrolifera",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/3771",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "industria del tabacco": {
+      "frequenza": 161,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/1395",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "sigaretta": {
+          "frequenza": 35,
+          "padre_controllato": "industria del tabacco",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/1395",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "industria elettrica": {
+      "frequenza": 156,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/3783",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "illuminazione": {
+          "frequenza": 76,
+          "padre_controllato": "industria elettrica",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/626",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {
+            "lampadina": {
+              "frequenza": 41,
+              "padre_controllato": "illuminazione",
+              "vocabolari_controllati": [
+                "EuroVoc"
+              ],
+              "alignments": [
+                {
+                  "vocabulary": "EuroVoc",
+                  "scheme_uri": "http://eurovoc.europa.eu/",
+                  "concept_uri": "http://eurovoc.europa.eu/1828",
+                  "relation": "skos:exactMatch"
+                }
+              ],
+              "sottocategorie": {}
+            }
+          }
+        },
+        "frigorifero": {
+          "frequenza": 21,
+          "padre_controllato": "industria elettrica",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/3861",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "industria della carta": {
+      "frequenza": 147,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/1375",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "industria elettronica": {
+      "frequenza": 146,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/1400",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "televisore": {
+          "frequenza": 24,
+          "padre_controllato": "industria elettronica",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/2185",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "guerra": {
+      "frequenza": 136,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/1210",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "prima guerra mondiale": {
+          "frequenza": 45,
+          "padre_controllato": "guerra",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/7213",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        },
+        "seconda guerra mondiale": {
+          "frequenza": 41,
+          "padre_controllato": "guerra",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/7214",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "industria calzaturiera": {
+      "frequenza": 121,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/1368",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "scarpe": {
+          "frequenza": 55,
+          "padre_controllato": "industria calzaturiera",
+          "vocabolari_controllati": [
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300046065",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "sindacato": {
+      "frequenza": 87,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/3575",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "industria metallurgica": {
+      "frequenza": 73,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/3820",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "pesca": {
+      "frequenza": 71,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/1372",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "ristorante": {
+      "frequenza": 37,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/1373",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "previdenza sociale": {
+      "frequenza": 56,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/4050",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "pianoforte": {
+      "frequenza": 18,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "Getty AAT"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "Getty AAT",
+          "scheme_uri": "http://vocab.getty.edu/aat/",
+          "concept_uri": "http://vocab.getty.edu/aat/300042909",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {}
+    },
+    "pelletteria": {
+      "frequenza": 48,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/3886",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "cuoio": {
+          "frequenza": 20,
+          "padre_controllato": "pelletteria",
+          "vocabolari_controllati": [
+            "EuroVoc"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/315",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    },
+    "industria ottica": {
+      "frequenza": 31,
+      "padre_controllato": null,
+      "vocabolari_controllati": [
+        "EuroVoc"
+      ],
+      "alignments": [
+        {
+          "vocabulary": "EuroVoc",
+          "scheme_uri": "http://eurovoc.europa.eu/",
+          "concept_uri": "http://eurovoc.europa.eu/1413",
+          "relation": "skos:exactMatch"
+        }
+      ],
+      "sottocategorie": {
+        "macchina fotografica": {
+          "frequenza": 17,
+          "padre_controllato": "industria ottica",
+          "vocabolari_controllati": [
+            "EuroVoc",
+            "Getty AAT"
+          ],
+          "alignments": [
+            {
+              "vocabulary": "EuroVoc",
+              "scheme_uri": "http://eurovoc.europa.eu/",
+              "concept_uri": "http://eurovoc.europa.eu/1416",
+              "relation": "skos:exactMatch"
+            },
+            {
+              "vocabulary": "Getty AAT",
+              "scheme_uri": "http://vocab.getty.edu/aat/",
+              "concept_uri": "http://vocab.getty.edu/aat/300022636",
+              "relation": "skos:exactMatch"
+            }
+          ],
+          "sottocategorie": {}
+        }
+      }
+    }
+  }
+}

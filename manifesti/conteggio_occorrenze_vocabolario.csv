@@ -1,0 +1,164 @@
+etichetta,livello,macro_categoria,vocabolari,occorrenze_dataset_completo,perc_dataset_completo,occorrenze_subset_bilanciato,occorrenze_subset_proporzionale,perc_subset_proporzionale,occorrenze_pool_few_shot,url_ufficiale
+turismo,1,turismo,EuroVoc,4498,23.146,86,271,27.1,4141,http://eurovoc.europa.eu/4470
+industria alimentare,1,industria alimentare,EuroVoc,2712,13.956,167,150,15.0,2395,http://eurovoc.europa.eu/1360
+sport,1,sport,EuroVoc,1884,9.695,34,109,10.9,1741,http://eurovoc.europa.eu/4245
+agricoltura,1,agricoltura,EuroVoc,1479,7.611,27,94,9.4,1358,http://eurovoc.europa.eu/5886
+tempo libero,1,tempo libero,EuroVoc,1445,7.436,32,87,8.7,1326,http://eurovoc.europa.eu/1700
+artigianato,1,artigianato,EuroVoc + Getty AAT,1229,6.324,8,78,7.8,1143,http://eurovoc.europa.eu/3619 | http://vocab.getty.edu/aat/300054704
+industria chimica,1,industria chimica,EuroVoc,1201,6.18,39,67,6.7,1095,http://eurovoc.europa.eu/1362
+industria meccanica,1,industria meccanica,EuroVoc,1096,5.64,42,60,6.0,994,http://eurovoc.europa.eu/1410
+trasporto terrestre,1,trasporto terrestre,EuroVoc,1065,5.48,29,62,6.2,974,http://eurovoc.europa.eu/4539
+montagna,2,turismo,EuroVoc,1037,5.336,8,64,6.4,965,http://eurovoc.europa.eu/1987
+esposizioni,1,esposizioni,Getty AAT,835,4.297,19,55,5.5,761,http://vocab.getty.edu/aat/300054766
+editoria,1,editoria,EuroVoc,810,4.168,40,43,4.3,727,http://eurovoc.europa.eu/667
+industria tessile,1,industria tessile,EuroVoc,629,3.237,47,38,3.8,544,http://eurovoc.europa.eu/1418
+musica,1,musica,EuroVoc,586,3.015,20,34,3.4,532,http://eurovoc.europa.eu/2023
+teatro,1,teatro,EuroVoc + Getty AAT,567,2.918,21,30,3.0,516,http://eurovoc.europa.eu/2810 | http://vocab.getty.edu/aat/300007117
+feste,2,tempo libero,Getty AAT,559,2.877,11,33,3.3,515,http://vocab.getty.edu/aat/300380266
+trasporto marittimo,1,trasporto marittimo,EuroVoc,519,2.671,15,32,3.2,472,http://eurovoc.europa.eu/4522
+amministrazione centrale,1,amministrazione centrale,EuroVoc,515,2.65,14,30,3.0,471,http://eurovoc.europa.eu/38
+mare,2,turismo,EuroVoc,513,2.64,8,32,3.2,473,http://eurovoc.europa.eu/1870
+compagnia di navigazione,2,trasporto marittimo,EuroVoc,513,2.64,11,29,2.9,473,http://eurovoc.europa.eu/4522
+abbigliamento,1,abbigliamento,EuroVoc + Getty AAT,488,2.511,41,27,2.7,420,http://eurovoc.europa.eu/4680 | http://vocab.getty.edu/aat/300266639 | http://vocab.getty.edu/aat/300209261
+mostra d'arte,1,mostra d'arte,EuroVoc,471,2.424,20,26,2.6,425,http://eurovoc.europa.eu/1780
+allevamento,1,allevamento,EuroVoc + Getty AAT,424,2.182,19,21,2.1,384,http://eurovoc.europa.eu/711 | http://vocab.getty.edu/aat/300254388
+pittura,1,pittura,EuroVoc,396,2.038,8,20,2.0,368,http://eurovoc.europa.eu/4112
+amministrazione comunale,1,amministrazione comunale,EuroVoc,358,1.842,8,22,2.2,328,http://eurovoc.europa.eu/68
+celebrazioni,1,celebrazioni,Getty AAT,353,1.816,10,22,2.2,321,http://vocab.getty.edu/aat/300152441
+trasporto aereo,1,trasporto aereo,EuroVoc,307,1.58,9,19,1.9,279,http://eurovoc.europa.eu/4505
+politica,1,politica,EuroVoc,299,1.539,10,19,1.9,270,http://eurovoc.europa.eu/4704
+quotidiano,2,editoria,EuroVoc,273,1.405,8,12,1.2,253,http://eurovoc.europa.eu/4144
+industria della gomma,1,industria della gomma,EuroVoc,251,1.292,11,15,1.5,225,http://eurovoc.europa.eu/1387
+banche,1,banche,Getty AAT,250,1.286,8,13,1.3,229,http://vocab.getty.edu/aat/300410327
+istruzione,1,istruzione,EuroVoc,249,1.281,11,11,1.1,227,http://eurovoc.europa.eu/668
+industria farmaceutica,1,industria farmaceutica,EuroVoc,231,1.189,8,14,1.4,209,http://eurovoc.europa.eu/1415
+lago,2,turismo,EuroVoc,218,1.122,8,13,1.3,197,http://eurovoc.europa.eu/5697
+libro,2,editoria,EuroVoc + Getty AAT,218,1.122,8,12,1.2,198,http://eurovoc.europa.eu/1392 | http://vocab.getty.edu/aat/300028051
+automobile,2,industria meccanica,EuroVoc,214,1.101,8,15,1.5,191,http://eurovoc.europa.eu/4261
+città,2,turismo,EuroVoc + Getty AAT,211,1.086,8,12,1.2,191,http://eurovoc.europa.eu/4709 | http://vocab.getty.edu/aat/300008389
+industria petrolifera,1,industria petrolifera,EuroVoc,192,0.988,13,11,1.1,168,http://eurovoc.europa.eu/1414
+bicicletta,2,industria meccanica,EuroVoc,191,0.983,8,11,1.1,172,http://eurovoc.europa.eu/4653
+partiti politici,2,politica,EuroVoc,178,0.916,8,10,1.0,160,http://eurovoc.europa.eu/2258
+scultura,2,pittura,EuroVoc + Getty AAT,168,0.865,8,9,0.9,151,http://eurovoc.europa.eu/5882 | http://vocab.getty.edu/aat/300047090
+concerto,2,musica,EuroVoc,166,0.854,8,12,1.2,146,http://eurovoc.europa.eu/2810
+amministrazione regionale,1,amministrazione regionale,EuroVoc,165,0.849,8,9,0.9,148,http://eurovoc.europa.eu/5120
+forze armate,1,forze armate,EuroVoc,162,0.834,11,9,0.9,142,http://eurovoc.europa.eu/2628
+difesa nazionale,1,difesa nazionale,EuroVoc,161,0.828,11,9,0.9,141,http://eurovoc.europa.eu/2464
+industria del tabacco,1,industria del tabacco,EuroVoc,161,0.828,8,10,1.0,143,http://eurovoc.europa.eu/1395
+birra,2,industria alimentare,EuroVoc,157,0.808,8,9,0.9,140,http://eurovoc.europa.eu/4883
+industria elettrica,1,industria elettrica,EuroVoc,156,0.803,16,8,0.8,132,http://eurovoc.europa.eu/3783
+vino,2,industria alimentare,EuroVoc,153,0.787,8,8,0.8,137,http://eurovoc.europa.eu/4713
+industria della carta,1,industria della carta,EuroVoc,147,0.756,8,8,0.8,131,http://eurovoc.europa.eu/1375
+industria elettronica,1,industria elettronica,EuroVoc,146,0.751,10,8,0.8,128,http://eurovoc.europa.eu/1400
+guerra,1,guerra,EuroVoc,136,0.7,16,7,0.7,113,http://eurovoc.europa.eu/1210
+alberghi,2,turismo,Getty AAT,135,0.695,8,6,0.6,121,http://vocab.getty.edu/aat/300007166
+amministrazione provinciale,1,amministrazione provinciale,EuroVoc,133,0.684,8,6,0.6,119,http://eurovoc.europa.eu/68
+dolciumi,2,industria alimentare,EuroVoc,131,0.674,10,8,0.8,113,http://eurovoc.europa.eu/2749
+acqua minerale,2,industria alimentare,EuroVoc,130,0.669,8,6,0.6,116,http://eurovoc.europa.eu/606
+musei,1,musei,Getty AAT,130,0.669,8,7,0.7,115,http://vocab.getty.edu/aat/300312281
+linea ferroviaria,2,trasporto terrestre,EuroVoc,127,0.654,8,7,0.7,112,http://eurovoc.europa.eu/3430
+sapone,2,industria chimica,EuroVoc,127,0.654,8,7,0.7,112,http://eurovoc.europa.eu/2744
+lotteria,2,tempo libero,EuroVoc,125,0.643,8,6,0.6,111,http://eurovoc.europa.eu/1527
+tessuti,2,industria tessile,Getty AAT,125,0.643,8,6,0.6,111,http://vocab.getty.edu/aat/300162391
+hotel,2,turismo,Getty AAT,122,0.628,8,7,0.7,107,http://vocab.getty.edu/aat/300007166
+industria calzaturiera,1,industria calzaturiera,EuroVoc,121,0.623,10,6,0.6,105,http://eurovoc.europa.eu/1368
+derivati del petrolio,2,industria petrolifera,EuroVoc,113,0.581,8,5,0.5,100,http://eurovoc.europa.eu/2772
+pasticceria,2,industria alimentare,EuroVoc,106,0.545,8,6,0.6,92,http://eurovoc.europa.eu/2277
+cosmetici,2,industria chimica,EuroVoc,100,0.515,8,5,0.5,87,http://eurovoc.europa.eu/2744
+treno,2,trasporto terrestre,EuroVoc,99,0.509,8,5,0.5,86,http://eurovoc.europa.eu/4657
+formaggio,2,industria alimentare,EuroVoc,98,0.504,8,5,0.5,85,http://eurovoc.europa.eu/1102
+architettura,1,architettura,EuroVoc,96,0.494,8,6,0.6,82,http://eurovoc.europa.eu/2471
+esercito,2,difesa nazionale,EuroVoc,93,0.479,8,6,0.6,79,http://eurovoc.europa.eu/2628
+letteratura,2,editoria,EuroVoc,93,0.479,8,5,0.5,80,http://eurovoc.europa.eu/1680
+fotografia,1,fotografia,EuroVoc,90,0.463,8,6,0.6,76,http://eurovoc.europa.eu/4096 | http://eurovoc.europa.eu/c_cdec6719
+vino spumante,2,industria alimentare,EuroVoc,88,0.453,8,4,0.4,76,http://eurovoc.europa.eu/4722
+sindacato,1,sindacato,EuroVoc,87,0.448,8,4,0.4,75,http://eurovoc.europa.eu/3575
+periodico,2,editoria,EuroVoc + Getty AAT,79,0.407,8,3,0.3,68,http://eurovoc.europa.eu/4139 | http://vocab.getty.edu/aat/300026657
+uva,2,agricoltura,EuroVoc,78,0.401,8,4,0.4,66,http://eurovoc.europa.eu/2888
+caramelle,3,industria alimentare,EuroVoc,76,0.391,8,3,0.3,65,http://eurovoc.europa.eu/2749
+illuminazione,2,industria elettrica,EuroVoc,76,0.391,8,4,0.4,64,http://eurovoc.europa.eu/626
+piroscafo,3,trasporto marittimo,EuroVoc,74,0.381,8,4,0.4,62,http://eurovoc.europa.eu/4827
+industria metallurgica,1,industria metallurgica,EuroVoc,73,0.376,8,5,0.5,60,http://eurovoc.europa.eu/3820
+pesca,1,pesca,EuroVoc,71,0.365,9,3,0.3,59,http://eurovoc.europa.eu/1372
+università,2,istruzione,EuroVoc,69,0.355,8,3,0.3,58,http://eurovoc.europa.eu/4151
+impermeabile,2,abbigliamento,Getty AAT,69,0.355,8,3,0.3,58,http://vocab.getty.edu/aat/300209850
+grafica,1,grafica,EuroVoc,69,0.355,8,5,0.5,56,http://eurovoc.europa.eu/4837
+motocicletta,2,industria meccanica,EuroVoc,69,0.355,8,3,0.3,58,http://eurovoc.europa.eu/4653
+caffè,2,industria alimentare,EuroVoc,69,0.355,8,3,0.3,58,http://eurovoc.europa.eu/5088
+arte,2,editoria,EuroVoc + Getty AAT,67,0.345,8,3,0.3,56,http://eurovoc.europa.eu/2688 | http://vocab.getty.edu/aat/300054138
+insetticida,2,industria chimica,EuroVoc,67,0.345,8,3,0.3,56,http://eurovoc.europa.eu/5227
+aeroplano,2,trasporto aereo,EuroVoc,67,0.345,8,4,0.4,55,http://eurovoc.europa.eu/4438
+cavallo,2,allevamento,EuroVoc,65,0.334,8,3,0.3,54,http://eurovoc.europa.eu/842
+marsala,2,industria alimentare,EuroVoc,63,0.324,8,4,0.4,51,http://eurovoc.europa.eu/4720
+riscaldamento,1,riscaldamento,EuroVoc,62,0.319,8,3,0.3,51,http://eurovoc.europa.eu/5503
+circo,1,circo,EuroVoc,61,0.314,8,3,0.3,50,http://eurovoc.europa.eu/2810
+governo,1,governo,EuroVoc,59,0.304,8,2,0.2,49,http://eurovoc.europa.eu/1172
+biscotti,2,industria alimentare,EuroVoc,56,0.288,8,2,0.2,46,http://eurovoc.europa.eu/2749
+previdenza sociale,1,previdenza sociale,EuroVoc,56,0.288,9,3,0.3,44,http://eurovoc.europa.eu/4050
+scarpe,2,industria calzaturiera,Getty AAT,55,0.283,8,3,0.3,44,http://vocab.getty.edu/aat/300046065
+calcio,2,sport,EuroVoc,53,0.273,8,2,0.2,43,http://eurovoc.europa.eu/5304
+cognac,2,industria alimentare,EuroVoc,51,0.262,8,2,0.2,41,http://eurovoc.europa.eu/601
+lana,2,industria tessile,EuroVoc,49,0.252,8,2,0.2,39,http://eurovoc.europa.eu/1564
+pollame,2,allevamento,EuroVoc,49,0.252,8,3,0.3,38,http://eurovoc.europa.eu/4743
+cacao,2,industria alimentare,EuroVoc,49,0.252,8,2,0.2,39,http://eurovoc.europa.eu/5078
+pneumatico,2,industria della gomma,EuroVoc,48,0.247,8,3,0.3,37,http://eurovoc.europa.eu/2430
+pelletteria,1,pelletteria,EuroVoc,48,0.247,8,3,0.3,37,http://eurovoc.europa.eu/3886
+concime,2,industria chimica,EuroVoc,46,0.237,8,2,0.2,36,http://eurovoc.europa.eu/764
+biancheria intima,2,abbigliamento,Getty AAT,45,0.232,8,2,0.2,35,http://vocab.getty.edu/aat/300209267
+danza,2,teatro,EuroVoc,45,0.232,8,1,0.1,36,http://eurovoc.europa.eu/2810
+prima guerra mondiale,2,guerra,EuroVoc,45,0.232,8,2,0.2,35,http://eurovoc.europa.eu/7213
+benzina,2,industria petrolifera,EuroVoc,44,0.226,8,2,0.2,34,http://eurovoc.europa.eu/3771
+olimpiadi,2,sport,EuroVoc,42,0.216,8,2,0.2,32,http://eurovoc.europa.eu/1530
+seconda guerra mondiale,2,guerra,EuroVoc,41,0.211,8,2,0.2,31,http://eurovoc.europa.eu/7214
+lampadina,3,industria elettrica,EuroVoc,41,0.211,8,2,0.2,31,http://eurovoc.europa.eu/1828
+cioccolatini,2,industria alimentare,EuroVoc,41,0.211,8,2,0.2,31,http://eurovoc.europa.eu/2749
+costume,2,editoria,Getty AAT,39,0.201,8,2,0.2,29,http://vocab.getty.edu/aat/300266810
+aviazione,2,difesa nazionale,EuroVoc,39,0.201,8,2,0.2,29,http://eurovoc.europa.eu/4505
+aperitivo,2,industria alimentare,EuroVoc,39,0.201,8,2,0.2,29,http://eurovoc.europa.eu/2104
+ristorante,1,ristorante,EuroVoc,37,0.19,8,3,0.3,26,http://eurovoc.europa.eu/1373
+propaganda politica,1,propaganda politica,EuroVoc,36,0.185,8,2,0.2,26,http://eurovoc.europa.eu/7385
+gioco,2,tempo libero,EuroVoc,36,0.185,8,2,0.2,26,http://eurovoc.europa.eu/3334
+salumi,2,industria alimentare,EuroVoc,36,0.185,8,1,0.1,27,http://eurovoc.europa.eu/2738
+re,1,re,EuroVoc + Getty AAT,35,0.18,8,1,0.1,26,http://eurovoc.europa.eu/5805 | http://vocab.getty.edu/aat/300025481
+sigaretta,2,industria del tabacco,EuroVoc,35,0.18,8,2,0.2,25,http://eurovoc.europa.eu/1395
+maschere,3,tempo libero,Getty AAT,34,0.175,8,2,0.2,24,http://vocab.getty.edu/aat/300138758
+margarina,2,industria alimentare,EuroVoc,33,0.17,8,1,0.1,24,http://eurovoc.europa.eu/1814
+balletto,2,teatro,EuroVoc,31,0.16,8,1,0.1,22,http://eurovoc.europa.eu/2810
+industria ottica,1,industria ottica,EuroVoc,31,0.16,8,1,0.1,22,http://eurovoc.europa.eu/1413
+ministero,2,amministrazione centrale,EuroVoc,29,0.149,8,1,0.1,20,http://eurovoc.europa.eu/5116
+grano,2,agricoltura,EuroVoc,29,0.149,8,1,0.1,20,http://eurovoc.europa.eu/4994
+estratto di carne,2,industria alimentare,EuroVoc,28,0.144,8,1,0.1,19,http://eurovoc.europa.eu/2738
+laghi,2,turismo,Getty AAT,28,0.144,8,1,0.1,19,http://vocab.getty.edu/aat/300008680
+latte,2,industria alimentare,EuroVoc,28,0.144,8,1,0.1,19,http://eurovoc.europa.eu/1565
+motore,2,industria meccanica,EuroVoc,26,0.134,8,1,0.1,17,http://eurovoc.europa.eu/1994
+ortaggi,2,agricoltura,EuroVoc,26,0.134,8,1,0.1,17,http://eurovoc.europa.eu/1602
+fiume,2,turismo,EuroVoc,25,0.129,8,1,0.1,16,http://eurovoc.europa.eu/260
+disegno,1,disegno,EuroVoc,25,0.129,8,1,0.1,16,http://eurovoc.europa.eu/4837
+cultura,2,editoria,EuroVoc,25,0.129,8,1,0.1,16,http://eurovoc.europa.eu/317
+trattore,2,industria meccanica,EuroVoc,25,0.129,8,1,0.1,16,http://eurovoc.europa.eu/4476
+televisore,2,industria elettronica,EuroVoc,24,0.124,8,1,0.1,15,http://eurovoc.europa.eu/2185
+arti decorative,2,esposizioni,EuroVoc + Getty AAT,24,0.124,8,1,0.1,15,http://eurovoc.europa.eu/4837 | http://vocab.getty.edu/aat/300054168
+pittore,2,celebrazioni,EuroVoc + Getty AAT,23,0.118,8,1,0.1,14,http://eurovoc.europa.eu/3598 | http://vocab.getty.edu/aat/300025136
+vernice,2,industria chimica,EuroVoc,23,0.118,8,1,0.1,14,http://eurovoc.europa.eu/3811
+maglieria,2,abbigliamento,EuroVoc,23,0.118,8,1,0.1,14,http://eurovoc.europa.eu/5024
+televisione,1,televisione,EuroVoc,22,0.113,8,1,0.1,13,http://eurovoc.europa.eu/4432
+burro,2,industria alimentare,EuroVoc,22,0.113,8,1,0.1,13,http://eurovoc.europa.eu/4860
+aranciata,2,industria alimentare,EuroVoc,21,0.108,8,1,0.1,12,http://eurovoc.europa.eu/1665
+operetta,2,teatro,Getty AAT,21,0.108,8,1,0.1,12,http://vocab.getty.edu/aat/300417594
+incisione,1,incisione,Getty AAT,21,0.108,9,1,0.1,11,http://vocab.getty.edu/aat/300041340 | http://vocab.getty.edu/aat/300053829
+frigorifero,2,industria elettrica,EuroVoc,21,0.108,8,1,0.1,12,http://eurovoc.europa.eu/3861
+design,1,design,Getty AAT,21,0.108,8,1,0.1,12,http://vocab.getty.edu/aat/300102051
+casinò,2,tempo libero,EuroVoc + Getty AAT,20,0.103,8,1,0.1,11,http://eurovoc.europa.eu/3335 | http://vocab.getty.edu/aat/300049197
+cuoio,2,pelletteria,EuroVoc,20,0.103,8,1,0.1,11,http://eurovoc.europa.eu/315
+tram,2,trasporto terrestre,EuroVoc + Getty AAT,20,0.103,8,1,0.1,11,http://eurovoc.europa.eu/4657 | http://vocab.getty.edu/aat/300312280
+tè,2,industria alimentare,EuroVoc + Getty AAT,20,0.103,8,1,0.1,11,http://eurovoc.europa.eu/4454 | http://vocab.getty.edu/aat/300249828
+crociera,2,turismo,EuroVoc,19,0.098,8,1,0.1,10,http://eurovoc.europa.eu/4767
+gelato,2,industria alimentare,EuroVoc,19,0.098,8,1,0.1,10,http://eurovoc.europa.eu/303
+trasmissione radiofonica,1,trasmissione radiofonica,EuroVoc,19,0.098,8,1,0.1,10,http://eurovoc.europa.eu/2883
+pantaloni,2,abbigliamento,Getty AAT,18,0.093,8,0,0.0,10,http://vocab.getty.edu/aat/300209935
+pianoforte,1,pianoforte,Getty AAT,18,0.093,8,1,0.1,9,http://vocab.getty.edu/aat/300042909
+cappotto,2,abbigliamento,Getty AAT,18,0.093,8,1,0.1,9,http://vocab.getty.edu/aat/300046143
+autobus,2,trasporto terrestre,EuroVoc + Getty AAT,17,0.087,8,1,0.1,8,http://eurovoc.europa.eu/4197 | http://vocab.getty.edu/aat/300212677
+macchina fotografica,2,industria ottica,EuroVoc + Getty AAT,17,0.087,8,0,0.0,9,http://eurovoc.europa.eu/1416 | http://vocab.getty.edu/aat/300022636
+ceramica,2,mostra d'arte,EuroVoc + Getty AAT,17,0.087,8,1,0.1,8,http://eurovoc.europa.eu/5359 | http://vocab.getty.edu/aat/300235507
+giacca,2,abbigliamento,Getty AAT,17,0.087,9,0,0.0,8,http://vocab.getty.edu/aat/300046167

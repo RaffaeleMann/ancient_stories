@@ -1,0 +1,434 @@
+{
+  "riepilogo": {
+    "categoria_merceologica": {
+      "termini_distinti_dataset": 4627,
+      "eurovoc_getty": {
+        "termini": 163,
+        "occorrenze": 37373,
+        "schede": 17663
+      },
+      "pico_4_3": {
+        "termini": 0,
+        "occorrenze": 0,
+        "schede": 0
+      },
+      "ateco_2007": {
+        "termini": 25,
+        "occorrenze": 1820,
+        "schede": 1546
+      }
+    },
+    "lettura_iconografica": {
+      "token_distinti_dataset": 26356,
+      "pico_4_3": {
+        "termini": 0,
+        "occorrenze": 0,
+        "schede": 0
+      }
+    }
+  },
+  "top_categoria_solo_pico": [],
+  "top_iconografia_in_pico": [],
+  "top_iconografia_non_in_pico_per_bncf": [
+    {
+      "termine": "figura femminile",
+      "occorrenze": 3934
+    },
+    {
+      "termine": "figura maschile",
+      "occorrenze": 3792
+    },
+    {
+      "termine": "enti di promozione turistica",
+      "occorrenze": 3176
+    },
+    {
+      "termine": "figure maschili",
+      "occorrenze": 2150
+    },
+    {
+      "termine": "architetture",
+      "occorrenze": 1526
+    },
+    {
+      "termine": "veduta di città",
+      "occorrenze": 1471
+    },
+    {
+      "termine": "fiere",
+      "occorrenze": 1467
+    },
+    {
+      "termine": "bevande",
+      "occorrenze": 1398
+    },
+    {
+      "termine": "trasporti",
+      "occorrenze": 1395
+    },
+    {
+      "termine": "figure femminili",
+      "occorrenze": 1339
+    },
+    {
+      "termine": "riduzioni ferroviarie",
+      "occorrenze": 1243
+    },
+    {
+      "termine": "agricoltura",
+      "occorrenze": 1228
+    },
+    {
+      "termine": "mare",
+      "occorrenze": 1227
+    },
+    {
+      "termine": "montagna",
+      "occorrenze": 1222
+    },
+    {
+      "termine": "mostre",
+      "occorrenze": 1186
+    },
+    {
+      "termine": "artigianato",
+      "occorrenze": 1125
+    },
+    {
+      "termine": "industria",
+      "occorrenze": 1103
+    },
+    {
+      "termine": "trasporto terrestre",
+      "occorrenze": 1088
+    },
+    {
+      "termine": "turismo",
+      "occorrenze": 1064
+    },
+    {
+      "termine": "compagnia ferroviaria",
+      "occorrenze": 1056
+    },
+    {
+      "termine": "amministrazione pubblica",
+      "occorrenze": 990
+    },
+    {
+      "termine": "sport",
+      "occorrenze": 918
+    },
+    {
+      "termine": "esposizioni",
+      "occorrenze": 829
+    },
+    {
+      "termine": "editoria",
+      "occorrenze": 809
+    },
+    {
+      "termine": "tempo libero",
+      "occorrenze": 754
+    },
+    {
+      "termine": "gare",
+      "occorrenze": 700
+    },
+    {
+      "termine": "fiori",
+      "occorrenze": 641
+    },
+    {
+      "termine": "montagne",
+      "occorrenze": 628
+    },
+    {
+      "termine": "cappello",
+      "occorrenze": 608
+    },
+    {
+      "termine": "mezzi di trasporto",
+      "occorrenze": 598
+    },
+    {
+      "termine": "teatro",
+      "occorrenze": 595
+    },
+    {
+      "termine": "musica",
+      "occorrenze": 590
+    },
+    {
+      "termine": "spettacolo",
+      "occorrenze": 582
+    },
+    {
+      "termine": "enti locali",
+      "occorrenze": 580
+    },
+    {
+      "termine": "abbigliamento",
+      "occorrenze": 564
+    },
+    {
+      "termine": "feste",
+      "occorrenze": 557
+    },
+    {
+      "termine": "commercio",
+      "occorrenze": 555
+    },
+    {
+      "termine": "alberi",
+      "occorrenze": 522
+    },
+    {
+      "termine": "associazioni economiche",
+      "occorrenze": 521
+    },
+    {
+      "termine": "amministrazione centrale",
+      "occorrenze": 515
+    },
+    {
+      "termine": "compagnia di navigazione",
+      "occorrenze": 514
+    },
+    {
+      "termine": "trasporto marittimo",
+      "occorrenze": 510
+    },
+    {
+      "termine": "concorsi",
+      "occorrenze": 500
+    },
+    {
+      "termine": "neve",
+      "occorrenze": 489
+    },
+    {
+      "termine": "liquori",
+      "occorrenze": 485
+    },
+    {
+      "termine": "mostra d'arte",
+      "occorrenze": 475
+    },
+    {
+      "termine": "bambino",
+      "occorrenze": 472
+    },
+    {
+      "termine": "manifestazioni culturali",
+      "occorrenze": 448
+    },
+    {
+      "termine": "chiesa",
+      "occorrenze": 439
+    },
+    {
+      "termine": "automobile",
+      "occorrenze": 433
+    },
+    {
+      "termine": "architettura",
+      "occorrenze": 424
+    },
+    {
+      "termine": "cavallo",
+      "occorrenze": 410
+    },
+    {
+      "termine": "pittura",
+      "occorrenze": 410
+    },
+    {
+      "termine": "sci",
+      "occorrenze": 398
+    },
+    {
+      "termine": "lago",
+      "occorrenze": 388
+    },
+    {
+      "termine": "informazione e comunicazione",
+      "occorrenze": 381
+    },
+    {
+      "termine": "associazioni sociali",
+      "occorrenze": 374
+    },
+    {
+      "termine": "associazioni culturali",
+      "occorrenze": 363
+    },
+    {
+      "termine": "cavalli",
+      "occorrenze": 362
+    },
+    {
+      "termine": "associazioni sportive",
+      "occorrenze": 362
+    },
+    {
+      "termine": "amministrazione comunale",
+      "occorrenze": 357
+    },
+    {
+      "termine": "ippica",
+      "occorrenze": 353
+    },
+    {
+      "termine": "celebrazioni",
+      "occorrenze": 351
+    },
+    {
+      "termine": "manifestazioni",
+      "occorrenze": 346
+    },
+    {
+      "termine": "animali",
+      "occorrenze": 344
+    },
+    {
+      "termine": "automobilismo",
+      "occorrenze": 343
+    },
+    {
+      "termine": "scultura",
+      "occorrenze": 330
+    },
+    {
+      "termine": "città",
+      "occorrenze": 325
+    },
+    {
+      "termine": "folclore",
+      "occorrenze": 325
+    },
+    {
+      "termine": "bottiglia",
+      "occorrenze": 314
+    },
+    {
+      "termine": "vini speciali",
+      "occorrenze": 312
+    },
+    {
+      "termine": "trasporto aereo",
+      "occorrenze": 307
+    },
+    {
+      "termine": "industria meccanica",
+      "occorrenze": 299
+    },
+    {
+      "termine": "igiene personale",
+      "occorrenze": 296
+    },
+    {
+      "termine": "paesaggio",
+      "occorrenze": 293
+    },
+    {
+      "termine": "libro",
+      "occorrenze": 288
+    },
+    {
+      "termine": "bambina",
+      "occorrenze": 287
+    },
+    {
+      "termine": "bandiere",
+      "occorrenze": 283
+    },
+    {
+      "termine": "nave",
+      "occorrenze": 282
+    },
+    {
+      "termine": "associazioni di promozione turistica",
+      "occorrenze": 281
+    },
+    {
+      "termine": "grandi magazzini",
+      "occorrenze": 277
+    },
+    {
+      "termine": "compagnia aerea",
+      "occorrenze": 276
+    },
+    {
+      "termine": "quotidiano",
+      "occorrenze": 275
+    },
+    {
+      "termine": "frutta",
+      "occorrenze": 272
+    },
+    {
+      "termine": "politica",
+      "occorrenze": 267
+    },
+    {
+      "termine": "spiaggia",
+      "occorrenze": 260
+    },
+    {
+      "termine": "bicchiere",
+      "occorrenze": 253
+    },
+    {
+      "termine": "banche",
+      "occorrenze": 250
+    },
+    {
+      "termine": "esposizione d'arte",
+      "occorrenze": 245
+    },
+    {
+      "termine": "paesaggio montano",
+      "occorrenze": 244
+    },
+    {
+      "termine": "terme",
+      "occorrenze": 239
+    },
+    {
+      "termine": "cielo",
+      "occorrenze": 239
+    },
+    {
+      "termine": "bicicletta",
+      "occorrenze": 237
+    },
+    {
+      "termine": "saponi e detergenti",
+      "occorrenze": 237
+    },
+    {
+      "termine": "moda",
+      "occorrenze": 231
+    },
+    {
+      "termine": "campanile",
+      "occorrenze": 229
+    },
+    {
+      "termine": "strada",
+      "occorrenze": 228
+    },
+    {
+      "termine": "case",
+      "occorrenze": 227
+    },
+    {
+      "termine": "edifici",
+      "occorrenze": 226
+    },
+    {
+      "termine": "uva",
+      "occorrenze": 226
+    }
+  ]
+}
